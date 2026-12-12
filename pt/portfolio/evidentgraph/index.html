@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1c1d2f"><meta name="description" content="Compare duas versões do contrato da API da Stripe e rastreie quais clientes simulados usam os campos alterados a partir das dependências documentadas."><title>EvidentGraph | Antonio Sergio Jr.</title><link rel="stylesheet" href="/style.css"><link rel="canonical" href="https://asccjr.github.io/pt/portfolio/evidentgraph/"><link rel="stylesheet" href="/portfolio/footer-credit.css">
+      <!-- shared:language -->
+<link rel="alternate" hreflang="en" href="https://asccjr.github.io/portfolio/evidentgraph/">
+    <link rel="alternate" hreflang="pt-BR" href="https://asccjr.github.io/pt/portfolio/evidentgraph/">
+    <link rel="stylesheet" href="/portfolio/language.css">
+    <script src="/portfolio/language.js" defer></script>
+<!-- /shared:language -->
+      <link rel="stylesheet" href="/portfolio/evidence.css">
+    <script src="/portfolio/evidence.js" defer></script>
+  </head><body><a class="skip" href="#conteudo">Ir para o conteúdo</a><!-- shared:header -->
+<header class="site-header">
+  <nav class="wrap" aria-label="Navegação principal">
+    <a class="signature" href="/pt/portfolio/">Portfólio</a>
+    <div class="navlinks">
+      <a href="/pt/portfolio/#projetos">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>Projetos
+      </a>
+      <a href="/pt/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M14 2H6a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7zM14 2v5h5M8.5 12h7M8.5 16h5" />
+        </svg>Currículo
+      </a>
+      <a href="https://github.com/ASCCJR">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
+        </svg>GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/asccjr/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.52-1.248-1.342-1.248s-1.359.539-1.359 1.248c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.4V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.164 1.193V6.17h-2.4c.03.678 0 7.224 0 7.224z"/>
+        </svg>LinkedIn
+      </a>
+    </div>
+    <div class="language-switch" role="group" aria-label="Idioma">
+      <a href="/portfolio/evidentgraph/" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a href="/pt/portfolio/evidentgraph/" lang="pt-BR" hreflang="pt-BR" aria-label="Português" aria-current="true">PT</a>
+    </div>
+  </nav>
+</header>
+<!-- /shared:header --><main id="conteudo" class="visual-case evidentgraph-case">
+  <section class="study-opening" aria-labelledby="titulo">
+    <div class="study-wrap"><div class="intro-copy"><a class="back" href="/pt/portfolio/#projetos">← Todos os projetos</a><h1 id="titulo">EvidentGraph</h1><p>Quando um campo muda no contrato de uma API, quais integrações precisam ser revisadas? O EvidentGraph compara versões, rastreia dependências e mostra o que os testes permitem concluir.</p>
+        <ul class="tech-list" aria-label="Tecnologias usadas">
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e0f0ef"><img src="/portfolio/assets/tecnologias/logos-fastapi-icon.svg" alt="" width="20" height="20"></span>FastAPI</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e3edf1"><img src="/portfolio/assets/tecnologias/simple-icons-sqlite.svg" alt="" width="20" height="20"></span>SQLite</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e7eef2"><img src="/portfolio/assets/tecnologias/simple-icons-opentelemetry.svg" alt="" width="20" height="20"></span>OpenTelemetry</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #eaeee2"><img src="/portfolio/assets/tecnologias/logos-openapi-icon.svg" alt="" width="20" height="20"></span>OpenAPI</li>
+        </ul><div class="study-actions"><a class="study-action" href="https://evidentgraph.github.io/evidence-graph/caso-stripe/">Abrir caso interativo da Stripe</a><a href="#investigacao">Ver capturas do caso</a></div></div></div>
+  </section>
+  <section class="study-wrap study-carousel" id="investigacao" aria-labelledby="study-title">
+    <h2 id="study-title">Da mudança no contrato ao teste do consumidor</h2>
+    <div class="study-deck">
+      <button type="button" class="carousel-arrow carousel-prev" data-step="-1" aria-label="Imagem anterior" aria-controls="study-slides" hidden></button>
+      <button type="button" class="carousel-arrow carousel-next" data-step="1" aria-label="Próxima imagem" aria-controls="study-slides" hidden></button>
+      <div class="carousel-dots" role="group" aria-label="Controles das imagens" hidden>
+        <button type="button" class="carousel-dot" data-slide="0" aria-label="Imagem 1 · Compare as duas versões" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="1" aria-label="Imagem 2 · Rastreie quem lê cada campo" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="2" aria-label="Imagem 3 · Confira o que o leitor retornou" aria-controls="study-slides"></button>
+      </div>
+      <p class="carousel-position" data-of="de" role="status"></p>
+      <div class="study-slides" id="study-slides">
+        <section class="study-proof" id="contrato" aria-labelledby="passo-contrato">
+          <div class="proof-head">
+            <h3 id="passo-contrato">Compare as duas versões</h3>
+            <p>Na versão Acacia, a fatura declara <code>subscription</code>. Na Basil, a documentação indica o caminho <code>parent.subscription_details.subscription</code>.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame" tabindex="0" role="region" aria-label="Compare as duas versões">
+              <picture><source media="(max-width: 720px)" srcset="/portfolio/assets/evidentgraph/contrato-celular.png" width="744" height="1340"><img src="/portfolio/assets/evidentgraph/contrato.png" width="1526" height="467" alt="Comparação no EvidentGraph entre Acacia, com subscription direto na fatura, e Basil, com a referência dentro de parent.subscription_details."></picture>
+            </div>
+            <figcaption><span>Comparação baseada em duas versões públicas do contrato da API da Stripe. <span class="scroll-hint">Role a captura para ver a comparação completa.</span></span><a href="/portfolio/assets/evidentgraph/contrato.png">Abrir imagem original</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="grafo" aria-labelledby="passo-grafo">
+          <div class="proof-head">
+            <h3 id="passo-grafo">Rastreie quem lê cada campo</h3>
+            <p>O grafo liga as duas versões aos campos documentados e aos <strong>dois leitores de exemplo</strong>. As conexões mostram qual caminho cada leitor consulta.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame graph-capture" tabindex="0" role="region" aria-label="Rastreie quem lê cada campo">
+              <img src="/portfolio/assets/evidentgraph/grafo.png" width="1183" height="682" alt="Grafo com três colunas. Contratos públicos, campos documentados e leitores simulados. O leitor antigo lê subscription e o adaptado lê a referência dentro de parent.subscription_details." loading="lazy">
+            </div>
+            <figcaption><span>As dependências foram declaradas para os leitores simulados. <span class="scroll-hint">Deslize o mapa para ver os leitores.</span></span><a href="/portfolio/assets/evidentgraph/grafo.png">Abrir imagem original</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="teste" aria-labelledby="passo-teste">
+          <div class="proof-head">
+            <h3 id="passo-teste">Confira o que o leitor retornou</h3>
+            <p>Com o contrato novo, o leitor antigo informou <strong>“Sem assinatura”</strong> em uma fatura vinculada. O leitor adaptado recuperou a associação no mesmo exemplo.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame" tabindex="0" role="region" aria-label="Confira o que o leitor retornou">
+              <picture><source media="(max-width: 720px)" srcset="/portfolio/assets/evidentgraph/leitores-celular.png" width="684" height="1664"><img src="/portfolio/assets/evidentgraph/leitores.png" width="1469" height="369" alt="Três resultados do teste. Leitor antigo com contrato anterior encontra a assinatura. Leitor antigo com contrato novo perde a associação. Leitor adaptado com contrato novo encontra a assinatura." loading="lazy"></picture>
+            </div>
+            <figcaption><span>Execução local com uma fatura fictícia, exibida na demonstração pública. <span class="scroll-hint">Role a captura para ver os três resultados.</span></span><a href="/portfolio/assets/evidentgraph/leitores.png">Abrir imagem original</a></figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+  </section>
+  <div class="study-method">
+    <div class="study-wrap">
+      <section class="project-notes" aria-labelledby="contribuicao">
+        <h2 id="contribuicao">Minha contribuição e escolhas</h2>
+        <p>Desenvolvi o EvidentGraph e levei o projeto à residência CTE-IA no SiDi. Construí o laboratório com FastAPI, SQLite e OpenTelemetry para investigar dependências e comparar versões de contratos OpenAPI.</p>
+        <p>No caso público da Stripe, conectei cada versão do contrato ao campo que ela documenta e aos leitores de exemplo. A análise distingue a mudança no contrato, os caminhos que cada leitor usa e o resultado da execução do código.</p>
+      </section>
+      <section class="project-notes" aria-labelledby="verificacao">
+        <h2 id="verificacao">O que foi verificado</h2>
+        <p>No contrato novo, o leitor antigo produziu o resultado esperado em <strong>2 de 9 cenários sintéticos</strong>. O adaptado atingiu <strong>9 de 9</strong> nesses mesmos cenários. As execuções foram locais, com recortes preparados a partir dos contratos públicos. O impacto em integrações reais da Stripe permanece desconhecido.</p>
+        <p>Conduzi testes guiados com dois colegas da residência, ajustei a navegação a partir dos comentários e conferi a versão publicada em oito cenários no navegador. Uma nova rodada com pessoas ainda é necessária para avaliar os ajustes.</p>
+        <div class="project-resources">
+          <a href="https://evidentgraph.github.io/evidence-graph/caso-stripe/demo/result.json">Ler o registro dos testes</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main><!-- shared:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Antonio Sergio Jr.</span>
+    <nav aria-label="Rodapé">
+      <a href="/pt/">Currículo</a>
+      <a href="mailto:antoniosergiok@gmail.com">antoniosergiok@gmail.com</a>
+      <a href="https://github.com/ASCCJR">GitHub</a>
+    </nav>
+    <p class="footer-credit">
+      <span>Criado com <a class="credit-badge" href="https://openai.com/codex/"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" width="15" height="15" alt="">Codex</a>.</span>
+      <span>Design orientado pela skill <a class="credit-badge" href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" width="15" height="15" alt="">frontend-design</a> da Anthropic.</span>
+    </p>
+  </div>
+</footer>
+<!-- /shared:footer --></body></html>

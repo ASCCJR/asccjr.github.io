@@ -1,92 +1,157 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Automação no Slack para acompanhar entregas, registrar ajustes e aprovações e informar quem deve agir em seguida.">
-  <meta name="theme-color" content="#1c1d2f">
-  <link rel="canonical" href="https://asccjr.github.io/portfolio/revez/">
-  <link rel="stylesheet" href="../style.css?rev=codigo">
-  <title>Revez | Antonio Sergio</title>
-</head>
-<body>
-  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
-      </nav>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" /><meta
+      name="theme-color"
+      content="#1c1d2f" /><meta
+      name="description"
+      content="Follow a delivery from the first review to the final announcement in Slack. Each handoff records the version, who acts next and what they need to do." /><title
+      >Revez | Antonio Sergio Jr.</title
+    ><link rel="stylesheet" href="/style.css" /><link
+      rel="canonical"
+      href="https://asccjr.github.io/portfolio/revez/" /><link rel="stylesheet" href="/portfolio/footer-credit.css">
+      <!-- shared:language -->
+<link rel="alternate" hreflang="en" href="https://asccjr.github.io/portfolio/revez/">
+    <link rel="alternate" hreflang="pt-BR" href="https://asccjr.github.io/pt/portfolio/revez/">
+    <link rel="stylesheet" href="/portfolio/language.css">
+    <script src="/portfolio/language.js" defer></script>
+<!-- /shared:language -->
+      <link rel="stylesheet" href="/portfolio/evidence.css">
+    <script src="/portfolio/evidence.js" defer></script>
+  </head
+  ><body
+    ><a class="skip" href="#conteudo">Skip to content</a
+    ><!-- shared:header -->
+<header class="site-header">
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="signature" href="/portfolio/">Portfolio</a>
+    <div class="navlinks">
+      <a href="/portfolio/#projetos">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>Projects
+      </a>
+      <a href="/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M14 2H6a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7zM14 2v5h5M8.5 12h7M8.5 16h5" />
+        </svg>Résumé
+      </a>
+      <a href="https://github.com/ASCCJR">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
+        </svg>GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/asccjr/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.52-1.248-1.342-1.248s-1.359.539-1.359 1.248c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.4V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.164 1.193V6.17h-2.4c.03.678 0 7.224 0 7.224z"/>
+        </svg>LinkedIn
+      </a>
     </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero case-hero revez-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <div>
-          <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
-          <h1 id="titulo">Revez</h1>
-          <p>Acompanhamento de entregas no Slack, da revisão ao comunicado. As consultas autorizadas informam o estado da tarefa, a próxima ação e quem deve executá-la.</p>
-        </div>
-        <figure class="revez-hero-cover">
-          <img src="../assets/revez-capa.png" alt="Capa ilustrada do Revez. Slack, Make e Google Sheets acompanham revisão, ajustes e aprovação de uma entrega simulada." width="1536" height="1024" fetchpriority="high">
-          <figcaption>Capa ilustrativa. A variação de 60% para 75% vem da correção do SLA na amostra fictícia.</figcaption>
-        </figure>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/portfolio/revez/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+      <a href="/pt/portfolio/revez/" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a>
+    </div>
+  </nav>
+</header>
+<!-- /shared:header --><main id="conteudo" class="visual-case revez-case">
+  <section class="study-opening with-cover" aria-labelledby="titulo">
+    <div class="study-wrap">
+      <div class="intro-copy"><a class="back" href="/portfolio/#projetos">← All projects</a><h1 id="titulo">Revez</h1><p>When a deliverable comes back for changes, who acts next and which version should they use? Revez records each handoff and notifies the person responsible in Slack.</p>
+        <ul class="tech-list" aria-label="Technologies used">
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #ece7ed"><img src="/portfolio/assets/tecnologias/logos-slack-icon.svg" alt="" width="20" height="20"></span>Slack</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #f1e4f9"><img src="/portfolio/assets/tecnologias/simple-icons-make.svg" alt="" width="20" height="20"></span>Make</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e2f0ea"><img src="/portfolio/assets/tecnologias/simple-icons-googlesheets.svg" alt="" width="20" height="20"></span>Google Sheets</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #eee9f6"><img src="/portfolio/assets/tecnologias/lucide-sparkles.svg" alt="" width="20" height="20"></span>Generative AI</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e8edef"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" alt="" width="20" height="20"></span>Codex</li>
+        </ul><div class="study-actions"><a class="study-action" href="#investigacao">View Slack workflow</a></div></div>
+      <figure class="study-cover"><img src="/portfolio/assets/revez-capa.png" width="1536" height="1024" alt="Revez pilot cover illustrating the delivery review and approval workflow."></figure>
+    </div>
+  </section>
+  <section class="study-wrap study-carousel" id="investigacao" aria-labelledby="study-title">
+    <h2 id="study-title">Pilot workflow in Slack</h2>
+    <div class="study-deck">
+      <button type="button" class="carousel-arrow carousel-prev" data-step="-1" aria-label="Previous image" aria-controls="study-slides" hidden></button>
+      <button type="button" class="carousel-arrow carousel-next" data-step="1" aria-label="Next image" aria-controls="study-slides" hidden></button>
+      <div class="carousel-dots" role="group" aria-label="Image controls" hidden>
+        <button type="button" class="carousel-dot" data-slide="0" aria-label="Image 1 · Check the status in a private message" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="1" aria-label="Image 2 · From review to approval" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="2" aria-label="Image 3 · Announce in the thread after authorization" aria-controls="study-slides"></button>
       </div>
-    </section>
-
-    <div class="wrap case-content">
-      <div class="split-case">
-        <section aria-labelledby="titulo-fluxo">
-          <h2 id="titulo-fluxo">Da revisão ao comunicado</h2>
-          <figure class="card diagram revez-flow">
-            <img src="../assets/revez-fluxo.svg" alt="Fluxograma do Revez. A consulta, o ajuste, a reentrega e a aprovação passam por mensagens diretas no Slack. Após a publicação simulada, a gestora autoriza o comunicado na thread." width="1120" height="842" loading="lazy">
-            <figcaption>
-              <span>Fluxo do piloto com dados fictícios e publicação simulada.</span>
-              <a href="../assets/revez-fluxo.svg">Abrir fluxograma em tamanho original</a>
-            </figcaption>
+      <p class="carousel-position" data-of="of" role="status"></p>
+      <div class="study-slides" id="study-slides">
+        <section class="study-proof" id="consulta" aria-labelledby="passo-consulta">
+          <div class="proof-head">
+            <h3 id="passo-consulta">Check the status in a private message</h3>
+            <p>In the <strong>DASH-002</strong> DM, Revez replies with the status, the next action, and who owns it.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame slack-capture" tabindex="0" role="region" aria-label="Check the status in a private message">
+              <img src="/portfolio/assets/revez-consulta-slack.png" width="660" height="118" alt="Slack capture showing DASH-002 as published in simulation. The next action is to follow up on the delivery, assigned to the manager.">
+            </div>
+            <figcaption><span>Capture of an actual Slack status request for a fictional deliverable. <span class="scroll-hint">Scroll the screenshot to read the full message.</span></span><a href="/portfolio/assets/revez-consulta-slack.png">Open full-size image</a></figcaption>
           </figure>
         </section>
-        <div class="case-sidebar">
-          <p class="lead">A IA extrai tarefas e responsáveis da proposta inicial. O Make valida permissões e versões, e o Google Sheets registra o estado da entrega e as transições.</p>
-          <div class="comparison">
-            <article class="card comparison-card">
-              <p class="category">Mensagens diretas</p>
-              <h3>Consulta, ajuste e aprovação</h3>
-              <p>A consulta responde na DM de quem perguntou. Pareceres e pedidos de ajuste são enviados apenas a quem precisa agir.</p>
-            </article>
-            <article class="card comparison-card corrected">
-              <p class="category">Thread da entrega</p>
-              <h3>Comunicado autorizado</h3>
-              <p>A liderança autoriza o comunicado após a publicação simulada. O Revez envia uma única mensagem na thread da entrega.</p>
-            </article>
+        <section class="study-proof" id="titulo-fluxo" aria-labelledby="passo-titulo-fluxo">
+          <div class="proof-head">
+            <h3 id="passo-titulo-fluxo">From review to approval</h3>
+            <p>In the <strong>DASH-003</strong> test, the reviewer requests a change by DM, the analyst resubmits the corrected version, and the reviewer approves it.</p>
           </div>
-          <section class="case-note" aria-labelledby="titulo-acesso">
-            <h2 id="titulo-acesso">Validação de acesso</h2>
-            <p>O teste com duas contas confirmou que os detalhes da tarefa só ficam disponíveis para a conta vinculada. A outra conta recebe uma resposta neutra na própria DM.</p>
-          </section>
-        </div>
-      </div>
-
-      <div class="proof-grid revez-proofs">
-        <figure class="card diagram slack-proof">
-          <img src="../assets/revez-consulta-slack.png" alt="O Revez apresenta, na DM, o estado simulado da entrega e a próxima ação da gestora." width="660" height="118" loading="lazy">
-          <figcaption>Consulta de status por DM. Captura do piloto com uma entrega fictícia.</figcaption>
-        </figure>
-        <figure class="card diagram slack-proof">
-          <img src="../assets/revez-comunicado-slack.png" alt="O Revez envia à thread a confirmação de que o painel está disponível no ambiente simulado." width="660" height="98" loading="lazy">
-          <figcaption>Comunicado na thread após a autorização. A publicação do painel foi simulada.</figcaption>
-        </figure>
+          <figure class="study-figure">
+            <div class="study-frame workflow-diagram" tabindex="0" role="region" aria-label="From review to approval">
+              <img src="/portfolio/assets/revez-fluxo-en.svg" width="1120" height="842" alt="Pilot diagram. The reviewer requests changes by DM, the analyst submits a corrected version, the reviewer approves it, and the manager authorizes the announcement." loading="lazy">
+            </div>
+            <figcaption><span>Diagram of the steps verified during the pilot.</span><a href="/portfolio/assets/revez-fluxo-en.svg">Open full-size diagram</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="comunicado" aria-labelledby="passo-comunicado">
+          <div class="proof-head">
+            <h3 id="passo-comunicado">Announce in the thread after authorization</h3>
+            <p>After the simulated <strong>DASH-003</strong> release is recorded, the manager authorizes the announcement by DM. Revez posts a single reply in the thread.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame slack-capture" tabindex="0" role="region" aria-label="Announce in the thread after authorization">
+              <img src="/portfolio/assets/revez-comunicado-slack.png" width="660" height="98" alt="Slack capture with one reply from Revez announcing that the fictional DASH-003 dashboard is available in the simulated environment." loading="lazy">
+            </div>
+            <figcaption><span>Capture of the authorized announcement in a private test thread. <span class="scroll-hint">Scroll the screenshot to read the full message.</span></span><a href="/portfolio/assets/revez-comunicado-slack.png">Open full-size image</a></figcaption>
+          </figure>
+        </section>
       </div>
     </div>
-  </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+  </section>
+  <div class="study-method">
+    <div class="study-wrap case-content">
+      <section class="project-notes" aria-labelledby="contribuicao">
+        <h2 id="contribuicao">My contribution and design choices</h2>
+        <p>I built this pilot while preparing for iFood’s GenAI internship selection process. I designed the handoffs between analyst, reviewer, and manager, recording the version and the next action at each step.</p>
+        <p>I used AI to extract tasks and owners from the initial proposal. Make checks permissions and versions before reading or updating Google Sheets. Status requests and feedback stay in direct messages. The delivery thread receives the announcement after the manager authorizes it.</p>
+      </section>
+      <section class="project-notes" aria-labelledby="titulo-acesso">
+        <h2 id="titulo-acesso">What the pilot verified</h2>
+        <p>I tested the same status request with two accounts. The assigned account received the status of DASH-002. The other received a neutral reply without a spreadsheet lookup. In the DASH-003 test, repeating the announcement command left a single reply in the thread.</p>
+        <p>The tasks and dashboard release were simulated. One account played both reviewer and manager in the announcement test. A next step would be to run the workflow with a different person in each role and measure the time from feedback to resubmission.</p>
+      </section>
+    </div>
+  </div>
+</main><!-- shared:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Antonio Sergio Jr.</span>
+    <nav aria-label="Footer">
+      <a href="/">Résumé</a>
+      <a href="mailto:antoniosergiok@gmail.com">antoniosergiok@gmail.com</a>
       <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
     </nav>
-  </footer>
-</body>
-</html>
+    <p class="footer-credit">
+      <span>Built with <a class="credit-badge" href="https://openai.com/codex/"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" width="15" height="15" alt="">Codex</a>.</span>
+      <span>Design guided by Anthropic’s <a class="credit-badge" href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" width="15" height="15" alt="">frontend-design</a> skill.</span>
+    </p>
+  </div>
+</footer>
+<!-- /shared:footer --></body
+  ></html
+>

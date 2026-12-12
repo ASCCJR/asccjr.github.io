@@ -1,0 +1,33 @@
+.footer-credit {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 0.35em;
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.65;
+}
+
+.credit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: baseline;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.credit-badge:hover,
+.credit-badge:focus-visible {
+  color: var(--link);
+  border-color: currentColor;
+  text-decoration: underline;
+}

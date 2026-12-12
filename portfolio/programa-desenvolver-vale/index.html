@@ -1,72 +1,225 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pipeline de machine learning para estimar o risco de alertas críticos em frota de mineração em uma janela de até quatro horas.">
-  <meta name="theme-color" content="#1c1d2f">
-  <link rel="canonical" href="https://asccjr.github.io/portfolio/programa-desenvolver-vale/">
-  <link rel="stylesheet" href="../style.css?rev=vale-premiacao">
-  <title>Antecipação de alertas críticos em frota de mineração | Antonio Sergio</title>
-</head>
-<body>
-  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
-      </nav>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" /><meta
+      name="theme-color"
+      content="#1c1d2f" /><meta
+      name="description"
+      content="The fleet monitoring project won first place in Advanced Data Analytics in Vale’s 2026 Desenvolver program." /><title
+      >Early Warning for Mining Fleets | Antonio Sergio Jr.</title
+    ><link rel="stylesheet" href="/style.css" /><link
+      rel="canonical"
+      href="https://asccjr.github.io/portfolio/programa-desenvolver-vale/" /><link rel="stylesheet" href="/portfolio/footer-credit.css">
+      <!-- shared:language -->
+<link rel="alternate" hreflang="en" href="https://asccjr.github.io/portfolio/programa-desenvolver-vale/">
+    <link rel="alternate" hreflang="pt-BR" href="https://asccjr.github.io/pt/portfolio/programa-desenvolver-vale/">
+    <link rel="stylesheet" href="/portfolio/language.css">
+    <script src="/portfolio/language.js" defer></script>
+<!-- /shared:language -->
+    <link rel="stylesheet" href="/portfolio/evidence.css">
+    <script src="/portfolio/evidence.js" defer></script>
+  </head
+  ><body
+    ><a class="skip" href="#conteudo">Skip to content</a
+    ><!-- shared:header -->
+<header class="site-header">
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="signature" href="/portfolio/">Portfolio</a>
+    <div class="navlinks">
+      <a href="/portfolio/#projetos">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>Projects
+      </a>
+      <a href="/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M14 2H6a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7zM14 2v5h5M8.5 12h7M8.5 16h5" />
+        </svg>Résumé
+      </a>
+      <a href="https://github.com/ASCCJR">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
+        </svg>GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/asccjr/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.52-1.248-1.342-1.248s-1.359.539-1.359 1.248c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.4V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.164 1.193V6.17h-2.4c.03.678 0 7.224 0 7.224z"/>
+        </svg>LinkedIn
+      </a>
     </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero case-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
-        <h1 id="titulo">Antecipação de alertas críticos em frota de mineração</h1>
-        <p>1º lugar em Análise Avançada de Dados no Programa Desenvolver 2026 da Vale.</p>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/portfolio/programa-desenvolver-vale/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+      <a href="/pt/portfolio/programa-desenvolver-vale/" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a>
+    </div>
+  </nav>
+</header>
+<!-- /shared:header --><main id="conteudo" class="visual-case dashboard-case vale-case">
+  <section class="study-opening" aria-labelledby="titulo">
+    <div class="study-wrap">
+      <div class="intro-copy">
+        <a class="back" href="/portfolio/#projetos">← All projects</a>
+        <h1 id="titulo">Early Warning for Mining Fleets</h1>
+        <p id="desafio">Which truck should maintenance investigate first? The model estimates the risk of a critical alert within four hours. The Databricks dashboard shows which trucks to prioritize and which records to review.</p>
+        <ul class="tech-list" aria-label="Technologies used">
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #e7eef4"><img src="/portfolio/assets/tecnologias/logos-python.svg" alt="" width="20" height="20"></span>Python</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #f9e8e6"><img src="/portfolio/assets/tecnologias/logos-databricks-icon.svg" alt="" width="20" height="20"></span>Databricks</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #faebe4"><img src="/portfolio/assets/tecnologias/simple-icons-apachespark.svg" alt="" width="20" height="20"></span>PySpark</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #f9e8e4"><img src="/portfolio/assets/tecnologias/logos-dbt-icon.svg" alt="" width="20" height="20"></span>dbt</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #e7efea"><img src="/portfolio/assets/tecnologias/lucide-trees.svg" alt="" width="20" height="20"></span>LightGBM</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #e6f0f8"><img src="/portfolio/assets/tecnologias/simple-icons-mlflow.svg" alt="" width="20" height="20"></span>MLflow</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #e9edfb"><img src="/portfolio/assets/tecnologias/lucide-chart-spline.svg" alt="" width="20" height="20"></span>AI/BI Dashboards</li>
+          <li class="tech-badge"><span class="tech-icon" style="--tint: #eee9f6"><img src="/portfolio/assets/tecnologias/lucide-sparkles.svg" alt="" width="20" height="20"></span>Genie</li>
+        </ul>
+        <div class="study-actions">
+          <a class="study-action" href="#investigacao">Explore the dashboard workflow</a>
+          <a href="https://github.com/ASCCJR/Monitoramento_da_Frota">View code on GitHub</a>
+        </div>
       </div>
-    </section>
-
-    <div class="wrap case-content">
-      <div class="split-case">
-        <section aria-labelledby="desafio">
-          <h2 id="desafio">O desafio</h2>
-          <p class="lead">Estimar a ocorrência de alertas críticos em uma janela futura de até quatro horas para uma frota de mineração.</p>
-        </section>
-        <section aria-labelledby="entrega">
-          <h2 id="entrega">A entrega</h2>
-          <p class="lead">O pipeline prepara os dados, cria variáveis para os modelos e compara o desempenho das alternativas. O relatório técnico apresenta os resultados e as limitações da avaliação.</p>
-          <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-            <li>Python</li>
-            <li>Databricks</li>
-            <li>LightGBM</li>
-          </ul>
-        </section>
+    </div>
+  </section>
+  <section class="study-wrap study-carousel" id="investigacao" aria-labelledby="study-title">
+    <h2 id="study-title">How to investigate a risk signal</h2>
+    <div class="study-deck">
+      <button type="button" class="carousel-arrow carousel-prev" data-step="-1" aria-label="Previous image" aria-controls="study-slides" hidden></button>
+      <button type="button" class="carousel-arrow carousel-next" data-step="1" aria-label="Next image" aria-controls="study-slides" hidden></button>
+      <div class="carousel-dots" role="group" aria-label="Image controls" hidden>
+        <button type="button" class="carousel-dot" data-slide="0" aria-label="Image 1 · Fleet monitoring at a glance" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="1" aria-label="Image 2 · Choose where to start" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="2" aria-label="Image 3 · Why the truck stays in the queue" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="3" aria-label="Image 4 · Compare with the fleet’s history" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="4" aria-label="Image 5 · Query the same queue in Genie" aria-controls="study-slides"></button>
       </div>
-
-      <section class="case-note" aria-labelledby="premiacao">
-        <h2 id="premiacao">Premiação</h2>
-        <div class="proof-grid vale-plaque">
-          <figure class="card diagram">
-            <img src="../assets/vale-placa-reconhecimento.jpg" alt="Placa da Vale concedida a Antonio Sergio pelo 1º lugar em Análise Avançada de Dados no Programa Desenvolver 2026." width="960" height="530" loading="lazy">
+      <p class="carousel-position" data-of="of" role="status"></p>
+      <div class="study-slides" id="study-slides">
+        <section class="study-proof" id="capa" aria-labelledby="passo-capa">
+          <div class="proof-head">
+            <h3 id="passo-capa">Fleet monitoring at a glance</h3>
+            <p>The illustration brings together the dashboard’s monitoring, equipment, and history views.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame">
+              <img src="/portfolio/assets/vale/monitoramento-em-dispositivos.png" width="1860" height="846" alt="Fleet monitoring dashboard shown on a monitor, tablet, and phone.">
+            </div>
             <figcaption>
-              <span>1º lugar em Análise Avançada de Dados · Programa Desenvolver 2026</span>
-              <a href="../assets/vale-placa-reconhecimento.jpg">Ver placa em tamanho original</a>
+              <span>Concept illustration of a maintenance center.</span>
+              <a href="/portfolio/assets/vale/monitoramento-em-dispositivos.png">Open full-size image</a>
             </figcaption>
           </figure>
+        </section>
+        <section class="study-proof" id="acompanhamento" aria-labelledby="passo-acompanhamento">
+          <div class="proof-head">
+            <h3 id="passo-acompanhamento">Choose where to start</h3>
+            <p>At 10 a.m. on June 15, 2025, the historical view shows 29 monitored trucks and two signals to investigate. Both trucks stay in the queue without receiving a new warning at that hour.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame">
+              <img src="/portfolio/assets/vale/acompanhamento.png" width="3516" height="1780" alt="Screenshot showing 29 monitored trucks and two signals to investigate, ranked by priority." loading="lazy">
+            </div>
+            <figcaption>
+              <span>Monitoring view in Databricks. Screenshot in Portuguese.</span>
+              <a href="/portfolio/assets/vale/acompanhamento.png">Open full-size image</a>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="equipamento" aria-labelledby="passo-equipamento">
+          <div class="proof-head">
+            <h3 id="passo-equipamento">Why the truck stays in the queue</h3>
+            <p>At 10 a.m., the estimated risk still made <strong>CA65926</strong> a priority. The truck had already received a warning at 9 a.m., so the system followed its four-hour minimum interval and skipped a repeat warning.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame">
+              <img src="/portfolio/assets/vale/equipamento.png" width="3671" height="1845" alt="CA65926 details showing its investigation priority, recent records, and telemetry time series." loading="lazy">
+            </div>
+            <figcaption>
+              <span>Databricks Equipment view showing the previous four hours of telemetry. Screenshot in Portuguese.</span>
+              <a href="/portfolio/assets/vale/equipamento.png">Open full-size image</a>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="historico" aria-labelledby="passo-historico">
+          <div class="proof-head">
+            <h3 id="passo-historico">Compare with the fleet’s history</h3>
+            <p>For each day, the dashboard counts distinct trucks with warnings and distinct trucks with critical “Don’t Go” events. A truck can appear in both counts.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame">
+              <img src="/portfolio/assets/vale/historico.png" width="3617" height="1835" alt="Bar chart with daily truck counts for warnings and Don’t Go events." loading="lazy">
+            </div>
+            <figcaption>
+              <span>History view in Databricks. Screenshot in Portuguese.</span>
+              <a href="/portfolio/assets/vale/historico.png">Open full-size image</a>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="genie" aria-labelledby="passo-genie">
+          <div class="proof-head">
+            <h3 id="passo-genie">Query the same queue in Genie</h3>
+            <p>Genie queries the same views as the dashboard. For this example, it returned the two trucks in the same order and identified seven and four coolant-level records in the previous four hours.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame">
+              <img src="/portfolio/assets/vale/genie.png" width="1442" height="390" alt="Reply listing both prioritized trucks and the number of coolant-level records for each." loading="lazy">
+            </div>
+            <figcaption>
+              <span>Genie’s reply for the 10 a.m. historical view. Screenshot in Portuguese.</span>
+              <a href="/portfolio/assets/vale/genie.png">Open full-size image</a>
+            </figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+  </section>
+  <div class="study-method">
+    <div class="study-wrap">
+      <section class="project-notes" aria-labelledby="entrega">
+        <h2 id="entrega">What I built</h2>
+        <p>I developed the model and warning policy. The project featured here won first place in Advanced Data Analytics in Vale’s 2026 Desenvolver program.</p>
+        <p>The public repository documents the Databricks workflow from telemetry preparation to the investigation queue, including the AI/BI dashboard and Genie. The demonstration uses historical data from the challenge.</p>
+        <p>I used PySpark and dbt to prepare the records and build one snapshot per truck per hour, using the data available at that time. I trained the LightGBM model and registered it in MLflow.</p>
+        <p>The queue ranks trucks by estimated risk and respects hourly investigation capacity. I separated the queue from warning delivery to avoid repeat warnings while keeping priority trucks visible.</p>
+      </section>
+      <section class="project-notes" aria-labelledby="avaliacao">
+        <h2 id="avaliacao">Retrospective evaluation</h2>
+        <p>In the retrospective evaluation using June 2025 data, the reproduced warning policy matched <strong>78 of 222 eligible episodes (35.1%)</strong> to a warning. For matched warnings, the median lead time was <strong>93.3 minutes</strong>.</p>
+        <p>The historical reference matched 75 of 222 episodes (33.8%), with up to five candidates per hour. The new run capped the queue at three candidates per hour.</p>
+        <p>Some of June’s aggregated labels had already been reviewed before the evaluation. The effect on maintenance operations still needs to be measured in the field.</p>
+        <div class="vale-evaluation-links">
+          <a href="https://github.com/ASCCJR/Monitoramento_da_Frota/blob/main/docs/arquitetura-e-avaliacao.md">See architecture and retrospective evaluation</a>
+          <a href="https://github.com/ASCCJR/Monitoramento_da_Frota/blob/main/docs/relatorio-da-competicao.pdf">Report submitted to Vale (historical PDF)</a>
         </div>
       </section>
+      <section class="vale-award" id="premiacao" aria-labelledby="award-title">
+        <svg class="vale-award-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 9H4.5a2.5 2.5 0 0 1 0-5H7m10 5h2.5a2.5 2.5 0 0 0 0-5H17M7 21h10m-5-8v8M7 3h10v5a5 5 0 0 1-10 0z"/>
+        </svg>
+        <div>
+          <h2 id="award-title">First place in Advanced Data Analytics</h2>
+          <p>Vale’s 2026 Desenvolver program</p>
+        </div>
+        <a href="/portfolio/assets/vale-placa-reconhecimento.jpg">View the award plaque</a>
+      </section>
     </div>
-  </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+  </div>
+</main><!-- shared:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Antonio Sergio Jr.</span>
+    <nav aria-label="Footer">
+      <a href="/">Résumé</a>
+      <a href="mailto:antoniosergiok@gmail.com">antoniosergiok@gmail.com</a>
       <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
     </nav>
-  </footer>
-</body>
-</html>
+    <p class="footer-credit">
+      <span>Built with <a class="credit-badge" href="https://openai.com/codex/"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" width="15" height="15" alt="">Codex</a>.</span>
+      <span>Design guided by Anthropic’s <a class="credit-badge" href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" width="15" height="15" alt="">frontend-design</a> skill.</span>
+    </p>
+  </div>
+</footer>
+<!-- /shared:footer --></body
+  ></html
+>

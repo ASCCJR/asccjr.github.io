@@ -1,56 +1,157 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="O mesmo código Python gera um gráfico para revisão no notebook e uma descrição dos dados para o Claude.">
-  <meta name="theme-color" content="#1c1d2f">
-  <link rel="canonical" href="https://asccjr.github.io/portfolio/analise-com-jupytext/">
-  <link rel="stylesheet" href="../style.css?rev=codigo">
-  <title>Análise com Jupytext | Antonio Sergio</title>
-</head>
-<body>
-  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
-      </nav>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" /><meta
+      name="theme-color"
+      content="#1c1d2f" /><meta
+      name="description"
+      content="See how v1 of my Jupytext skill produced a chart, description, and table from the same data in the Delivery Copilot notebook." /><title
+      >Exploratory Analysis with Jupytext | Antonio Sergio Jr.</title
+    ><link rel="stylesheet" href="/style.css" /><link
+      rel="canonical"
+      href="https://asccjr.github.io/portfolio/analise-com-jupytext/" /><link rel="stylesheet" href="/portfolio/footer-credit.css">
+      <!-- shared:language -->
+<link rel="alternate" hreflang="en" href="https://asccjr.github.io/portfolio/analise-com-jupytext/">
+    <link rel="alternate" hreflang="pt-BR" href="https://asccjr.github.io/pt/portfolio/analise-com-jupytext/">
+    <link rel="stylesheet" href="/portfolio/language.css">
+    <script src="/portfolio/language.js" defer></script>
+<!-- /shared:language -->
+      <link rel="stylesheet" href="/portfolio/evidence.css">
+    <script src="/portfolio/evidence.js" defer></script>
+  </head
+  ><body
+    ><a class="skip" href="#conteudo">Skip to content</a
+    ><!-- shared:header -->
+<header class="site-header">
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="signature" href="/portfolio/">Portfolio</a>
+    <div class="navlinks">
+      <a href="/portfolio/#projetos">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>Projects
+      </a>
+      <a href="/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M14 2H6a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7zM14 2v5h5M8.5 12h7M8.5 16h5" />
+        </svg>Résumé
+      </a>
+      <a href="https://github.com/ASCCJR">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
+        </svg>GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/asccjr/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.52-1.248-1.342-1.248s-1.359.539-1.359 1.248c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.4V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.164 1.193V6.17h-2.4c.03.678 0 7.224 0 7.224z"/>
+        </svg>LinkedIn
+      </a>
     </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero case-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
-        <h1 id="titulo">Análise exploratória<br class="desktop-break"> <span>com Jupytext</span></h1>
-        <p>Fluxo em Python e Jupytext que apresenta o gráfico no notebook e disponibiliza para o Claude uma descrição textual gerada pelo código a partir dos mesmos dados.</p>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/portfolio/analise-com-jupytext/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+      <a href="/pt/portfolio/analise-com-jupytext/" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a>
+    </div>
+  </nav>
+</header>
+<!-- /shared:header --><main id="conteudo" class="visual-case">
+  <section class="study-opening" aria-labelledby="titulo">
+    <div class="study-wrap"><div class="intro-copy"><a class="back" href="/portfolio/#projetos">← All projects</a><h1 id="titulo">Exploratory Analysis with Jupytext</h1><p>How can I review a chart in a notebook and give Claude the same values as text? In v1 of my Jupytext skill, one Python script generates the chart, description, and table from the same aggregation. I applied this workflow to the Delivery Copilot analysis.</p>
+        <ul class="tech-list" aria-label="Technologies used">
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e7eef4"><img src="/portfolio/assets/tecnologias/logos-python.svg" alt="" width="20" height="20"></span>Python</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e9edf3"><img src="/portfolio/assets/tecnologias/logos-matplotlib-icon.svg" alt="" width="20" height="20"></span>Matplotlib</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #f2ece4"><img src="/portfolio/assets/tecnologias/lucide-file-diff.svg" alt="" width="20" height="20"></span>Jupytext</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #f5ebe7"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" alt="" width="20" height="20"></span>Claude</li>
+        </ul><div class="study-actions"><a class="study-action" href="https://github.com/ASCCJR/copiloto-de-entregas/blob/main/notebooks/eda_entregas.ipynb">Open the Delivery Copilot notebook</a><a href="#investigacao">View the workflow and outputs</a></div></div></div>
+  </section>
+  <section class="study-wrap study-carousel" id="investigacao" aria-labelledby="study-title">
+    <h2 id="study-title">From a Python script to the Olist analysis</h2>
+    <div class="study-deck">
+      <button type="button" class="carousel-arrow carousel-prev" data-step="-1" aria-label="Previous image" aria-controls="study-slides" hidden></button>
+      <button type="button" class="carousel-arrow carousel-next" data-step="1" aria-label="Next image" aria-controls="study-slides" hidden></button>
+      <div class="carousel-dots" role="group" aria-label="Image controls" hidden>
+        <button type="button" class="carousel-dot" data-slide="0" aria-label="Image 1 · Prepare the text for Claude" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="1" aria-label="Image 2 · Compare volume and rate in Delivery Copilot" aria-controls="study-slides"></button>
+        <button type="button" class="carousel-dot" data-slide="2" aria-label="Image 3 · Check the description and denominators" aria-controls="study-slides"></button>
       </div>
-    </section>
-
-    <div class="wrap case-content split-case">
-      <figure class="card diagram">
-        <img src="../assets/fluxo-analise-jupytext.png?rev=paleta" alt="O Jupytext converte o script Python em notebook. A partir dos mesmos dados, o código gera um gráfico e um texto para o Claude com 80% para a equipe A e 62,5% para a B." width="1672" height="941">
-        <figcaption>
-          <span>Demonstração com dados fictícios.</span>
-          <a href="../assets/fluxo-analise-jupytext.png?rev=paleta">Abrir diagrama em tamanho original</a>
-        </figcaption>
-      </figure>
-
-      <section class="case-note" aria-labelledby="titulo-revisao">
-        <h2 id="titulo-revisao">Revisão no notebook</h2>
-        <p>O notebook permite revisar distribuições e tendências e aplicar regras de negócio antes de definir o próximo recorte. A descrição conserva a métrica, os rótulos e os valores do gráfico para consulta pelo Claude.</p>
+      <p class="carousel-position" data-of="of" role="status"></p>
+      <div class="study-slides" id="study-slides">
+        <section class="study-proof" id="fluxo" aria-labelledby="passo-fluxo">
+          <div class="proof-head">
+            <h3 id="passo-fluxo">Prepare the text for Claude</h3>
+            <p>The Python script produces the chart and its description from the same data. Jupytext turns the code into a notebook, and Claude receives the text to support exploration.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame notebook-panorama" tabindex="0" role="region" aria-label="Prepare the text for Claude">
+              <img src="/portfolio/assets/fluxo-analise-jupytext.png" width="1672" height="941" alt="Illustration with fictional data. The script generates a chart for the notebook and a description for Claude, both with 80% for team A and 62.5% for team B.">
+            </div>
+            <figcaption><span>Diagram of the Claude workflow using fictional data. <span class="scroll-hint">Scroll the capture to see all the details.</span></span><a href="/portfolio/assets/fluxo-analise-jupytext.png">Open full-size image</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="notebook" aria-labelledby="passo-notebook">
+          <div class="proof-head">
+            <h3 id="passo-notebook">Compare volume and rate in Delivery Copilot</h3>
+            <p>In Olist’s historical data, São Paulo ranks first for the number of late deliveries and Alagoas ranks first for the rate. Each measure gives a different starting point for investigation.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame notebook-panorama" tabindex="0" role="region" aria-label="Compare volume and rate in Delivery Copilot">
+              <img src="/portfolio/assets/analise-com-jupytext/olist-volume-e-taxa.png" width="1289" height="470" alt="Two charts from the Delivery Copilot notebook. São Paulo ranks first by late-delivery count and Alagoas ranks first by late-delivery rate." loading="lazy">
+            </div>
+            <figcaption><span>Chart extracted from the saved Delivery Copilot notebook output. <span class="scroll-hint">Scroll the capture to see all the details.</span></span><a href="/portfolio/assets/analise-com-jupytext/olist-volume-e-taxa.png">Open full-size image</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="tabela" aria-labelledby="passo-tabela">
+          <div class="proof-head">
+            <h3 id="passo-tabela">Check the description and denominators</h3>
+            <p>The description and table are produced with the chart. The table includes the number of deliveries in each state to put each rate in context.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame" tabindex="0" role="region" aria-label="Check the description and denominators">
+              <picture><source media="(max-width: 720px)" srcset="/portfolio/assets/analise-com-jupytext/notebook-texto-tabela-celular.png" width="790" height="1058"><img src="/portfolio/assets/analise-com-jupytext/notebook-texto-tabela.png" width="1366" height="568" alt="Notebook description and table. São Paulo has 1,820 late deliveries out of 40,494, and Alagoas has 85 out of 397." loading="lazy"></picture>
+            </div>
+            <figcaption><span>Description and table saved in the notebook, rendered for the portfolio. <span class="scroll-hint">Scroll the capture if needed to read the full table.</span></span><a href="/portfolio/assets/analise-com-jupytext/notebook-texto-tabela.png">Open full-size image</a></figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+  </section>
+  <div class="study-method">
+    <div class="study-wrap">
+      <section class="project-notes" aria-labelledby="contribuicao">
+        <h2 id="contribuicao">My contribution and design choices</h2>
+        <p>I turned my exploratory analysis workflow into v1 of my <code>jupytext-notebooks</code> skill. I edit the Python source in <code>py:percent</code> cells and use Jupytext to generate the executed notebook. Each chart appears alongside its calculated description and a table.</p>
+        <p>I review the visual results and business rules in the notebook. When I use Claude to explore the data, I provide the description generated by the code. Its values and labels come from the same calculation as the figure.</p>
+      </section>
+      <section class="project-notes" aria-labelledby="titulo-revisao">
+        <h2 id="titulo-revisao">What v1 showed in Delivery Copilot</h2>
+        <p>In the Delivery Copilot notebook, one aggregation of historical Olist orders produced the rankings by late-delivery count and rate, the description, and the table with denominators. São Paulo recorded <strong>1,820 late deliveries out of 40,494</strong>. Alagoas had the highest rate, <strong>21.41% (85 out of 397)</strong>. The two measures point to different places to investigate.</p>
+        <p>Delivery Copilot documents v1 in use through the notebook outputs. The diagram uses fictional data to illustrate what Claude reads. This is the first version of the skill, open to improvement as I review more notebooks.</p>
+        <div class="project-resources">
+          <a href="https://github.com/ASCCJR/copiloto-de-entregas/blob/main/notebooks/eda_entregas.py">View the Python source on GitHub</a>
+          <a href="/portfolio/delivery-copilot/">Open the Delivery Copilot case</a>
+        </div>
       </section>
     </div>
-  </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+  </div>
+</main><!-- shared:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Antonio Sergio Jr.</span>
+    <nav aria-label="Footer">
+      <a href="/">Résumé</a>
+      <a href="mailto:antoniosergiok@gmail.com">antoniosergiok@gmail.com</a>
       <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
     </nav>
-  </footer>
-</body>
-</html>
+    <p class="footer-credit">
+      <span>Built with <a class="credit-badge" href="https://openai.com/codex/"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" width="15" height="15" alt="">Codex</a>.</span>
+      <span>Design guided by Anthropic’s <a class="credit-badge" href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" width="15" height="15" alt="">frontend-design</a> skill.</span>
+    </p>
+  </div>
+</footer>
+<!-- /shared:footer --></body
+  ></html
+>

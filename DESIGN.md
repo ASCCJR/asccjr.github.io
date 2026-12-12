@@ -35,5 +35,8 @@ Mantenha cada estado de gráfico identificado por texto e pela legenda. Reserve 
 
 ## Antes de publicar
 
+- Edite o cabeçalho e o rodapé compartilhados em `_includes/header.html` e `_includes/footer.html`. Na raiz do repositório, rode `python scripts/sync_layout.py` para aplicar as mudanças ao HTML das páginas. O comando `python scripts/sync_layout.py --check` identifica páginas desatualizadas. O site pode ser servido diretamente pelos arquivos HTML.
+- Ao criar uma página de projeto, copie os blocos delimitados pelos comentários `shared:header` e `shared:footer` de outro caso. Na vitrine, vincule o cartão à página do caso com `href` e à prévia com `data-template`. A busca usa o título e a categoria do cartão e os nomes dos badges da prévia.
+
 - Confira a vitrine, as capas, as páginas dos projetos e os links no computador e no celular.
 - Confira contraste, foco de teclado, texto alternativo e legibilidade. Use `portfolio/style.css` como referência dos valores aplicados no site e verifique os mesmos valores nos projetos com publicação própria.

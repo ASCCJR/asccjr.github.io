@@ -1,4 +1,10 @@
-.report-reader { max-width: 68rem; margin-inline: auto; overflow: hidden; }
+.nautical-resources { padding-block: clamp(28px, 5vw, 64px); }
+.report-reader {
+  max-width: 68rem;
+  margin: clamp(28px, 5vw, 64px) auto 0;
+  overflow: hidden;
+  scroll-margin-top: 12px;
+}
 .report-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -9,10 +15,44 @@
   border-bottom: 1px solid var(--line);
 }
 .report-toolbar h2 { font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.report-toolbar p { margin-top: .3rem; color: var(--muted); font-size: .95rem; }
 .report-original { font-size: .85rem; font-weight: 650; white-space: nowrap; }
+.report-details > summary {
+  min-height: 44px;
+  padding: .7rem clamp(.85rem, 2.6vw, 1.45rem);
+  color: var(--link);
+  font-weight: 640;
+  cursor: pointer;
+}
+.report-details[open] > summary { border-bottom: 1px solid var(--line); }
 .report-content {
   background: var(--lavender);
   padding: clamp(.5rem, 1.8vw, 1.2rem);
+}
+@media screen {
+  .report-content {
+    max-height: 70vh;
+    max-height: min(70svh, 54rem);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
+  }
+  .report-content:focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: -3px;
+  }
+}
+.lighthouse-program {
+  max-width: 68rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 4rem);
+}
+.lighthouse-program p { margin-top: .75rem; max-width: 52ch; color: var(--muted); }
+@media (max-width: 680px) {
+  .lighthouse-program { grid-template-columns: minmax(0, 1fr); }
 }
 .report-pages {
   display: grid;

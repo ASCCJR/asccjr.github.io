@@ -1,95 +1,162 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Automação de vagas públicas com Make e Greenhouse, extração de requisitos por trilha e resumo por e-mail.">
-  <meta name="theme-color" content="#1c1d2f">
-  <link rel="canonical" href="https://asccjr.github.io/portfolio/monitor-de-vagas/">
-  <link rel="stylesheet" href="../style.css?rev=codigo">
-  <title>Monitor de Vagas | Antonio Sergio</title>
-</head>
-<body>
-  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
-      </nav>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" /><meta
+      name="theme-color"
+      content="#1c1d2f" /><meta
+      name="description"
+      content="A Make workflow screens public Greenhouse listings by track, checks their requirements and emails a summary of eligible roles." /><title
+      >Job Monitor | Antonio Sergio Jr.</title
+    ><link rel="stylesheet" href="/style.css" /><link
+      rel="canonical"
+      href="https://asccjr.github.io/portfolio/monitor-de-vagas/" /><link rel="stylesheet" href="/portfolio/footer-credit.css">
+      <!-- shared:language -->
+<link rel="alternate" hreflang="en" href="https://asccjr.github.io/portfolio/monitor-de-vagas/">
+    <link rel="alternate" hreflang="pt-BR" href="https://asccjr.github.io/pt/portfolio/monitor-de-vagas/">
+    <link rel="stylesheet" href="/portfolio/language.css">
+    <script src="/portfolio/language.js" defer></script>
+<!-- /shared:language -->
+      <link rel="stylesheet" href="/portfolio/evidence.css">
+    <script src="/portfolio/evidence.js" defer></script>
+  </head
+  ><body
+    ><a class="skip" href="#conteudo">Skip to content</a
+    ><!-- shared:header -->
+<header class="site-header">
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="signature" href="/portfolio/">Portfolio</a>
+    <div class="navlinks">
+      <a href="/portfolio/#projetos">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>Projects
+      </a>
+      <a href="/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M14 2H6a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7zM14 2v5h5M8.5 12h7M8.5 16h5" />
+        </svg>Résumé
+      </a>
+      <a href="https://github.com/ASCCJR">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
+        </svg>GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/asccjr/">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.52-1.248-1.342-1.248s-1.359.539-1.359 1.248c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.4V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.164 1.193V6.17h-2.4c.03.678 0 7.224 0 7.224z"/>
+        </svg>LinkedIn
+      </a>
     </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero case-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
-        <h1 id="titulo">Monitor de Vagas</h1>
-        <p>Automação em Make que coleta vagas públicas no Greenhouse, extrai requisitos por trilha e envia um resumo por e-mail.</p>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/portfolio/monitor-de-vagas/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+      <a href="/pt/portfolio/monitor-de-vagas/" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a>
+    </div>
+  </nav>
+</header>
+<!-- /shared:header --><main id="conteudo" class="visual-case monitor-case">
+  <section class="study-opening" aria-labelledby="titulo">
+    <div class="study-wrap"><div class="intro-copy"><a class="back" href="/portfolio/#projetos">← All projects</a><h1 id="titulo">Job Monitor</h1><p>When looking for an entry-level role, candidates need to know which requirements apply to their chosen track. Job Monitor reads iFood’s public Greenhouse listings, checks the requirements, and sends a single digest of updates.</p>
+        <ul class="tech-list" aria-label="Technologies used">
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #f1e4f9"><img src="/portfolio/assets/tecnologias/simple-icons-make.svg" alt="" width="20" height="20"></span>Make</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e3edeb"><img src="/portfolio/assets/tecnologias/simple-icons-greenhouse.svg" alt="" width="20" height="20"></span>Greenhouse API</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #e2f0ea"><img src="/portfolio/assets/tecnologias/simple-icons-googlesheets.svg" alt="" width="20" height="20"></span>Google Sheets</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #f8e8e7"><img src="/portfolio/assets/tecnologias/logos-google-gmail.svg" alt="" width="20" height="20"></span>Gmail</li>
+        <li class="tech-badge"><span class="tech-icon" style="--tint: #eee9f6"><img src="/portfolio/assets/tecnologias/lucide-sparkles.svg" alt="" width="20" height="20"></span>Generative AI</li>
+        </ul><div class="study-actions"><a class="study-action" href="#investigacao">View the Make workflow</a></div></div></div>
+  </section>
+  <section class="study-wrap study-carousel" id="investigacao" aria-labelledby="study-title">
+    <h2 id="study-title">From the job board to the email digest</h2>
+    <div class="study-deck">
+      <button type="button" class="carousel-arrow carousel-prev" data-step="-1" aria-label="Previous image" aria-controls="study-slides" hidden></button>
+      <button type="button" class="carousel-arrow carousel-next" data-step="1" aria-label="Next image" aria-controls="study-slides" hidden></button>
+      <div class="carousel-dots" role="group" aria-label="Image controls" hidden>
+        <button class="carousel-dot" type="button" data-slide="0" aria-label="Image 1 · Fetch the job listings" aria-controls="study-slides"></button>
+        <button class="carousel-dot" type="button" data-slide="1" aria-label="Image 2 · Check the requirements for the track" aria-controls="study-slides"></button>
+        <button class="carousel-dot" type="button" data-slide="2" aria-label="Image 3 · Record versions and send one digest" aria-controls="study-slides"></button>
       </div>
-    </section>
-
-    <div class="wrap case-content split-case">
-      <section aria-labelledby="titulo-cenario">
-        <h2 id="titulo-cenario">Cenário no Make</h2>
-        <div class="proof-grid">
-          <figure class="card diagram">
-            <img src="../assets/monitor-make-visao-geral.jpg" alt="Cenário no Make, da consulta HTTP ao catálogo público até a confirmação no histórico." width="2314" height="167" loading="lazy">
-            <figcaption>
-              <span>Consulta ao Greenhouse, triagem, histórico e envio em um cenário.</span>
-              <a href="../assets/monitor-make-visao-geral.jpg">Abrir visão geral em tamanho original</a>
-            </figcaption>
-          </figure>
-          <figure class="card diagram">
-            <img src="../assets/monitor-make-triagem.jpg" alt="Módulos do Make que limpam a descrição, selecionam a trilha, extraem fatos e concluem a triagem." width="1920" height="361" loading="lazy">
-            <figcaption>
-              <span>Preparação do texto, extração pela IA e aplicação das regras de triagem.</span>
-              <a href="../assets/monitor-make-triagem.jpg">Abrir recorte da triagem</a>
-            </figcaption>
-          </figure>
-          <figure class="card diagram">
-            <img src="../assets/monitor-make-historico-resumo.jpg" alt="Módulos do Make para registrar vagas no Google Sheets, reunir os resultados, enviar o e-mail e confirmar o envio." width="1948" height="382" loading="lazy">
-            <figcaption>
-              <span>Registro no Google Sheets, consolidação do resumo e envio pelo Gmail.</span>
-              <a href="../assets/monitor-make-historico-resumo.jpg">Abrir recorte do envio</a>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <div class="case-sidebar">
-        <section aria-labelledby="titulo-comparacao">
-          <h2 id="titulo-comparacao">Extração de requisitos por trilha</h2>
-          <p class="lead">Um anúncio do iFood aceitava quem estivesse matriculado em curso superior ou técnico. O Monitor isolou a trilha AI Builder e conferiu esse requisito no texto original antes de decidir a triagem.</p>
-          <div class="comparison">
-            <article class="card comparison-card">
-              <p class="category">Saída da IA</p>
-              <h3>Graduação concluída</h3>
-              <p>A IA marcou a conclusão como obrigatória. O fluxo guardou essa classificação para que a divergência pudesse ser conferida.</p>
-            </article>
-            <article class="card comparison-card corrected">
-              <p class="category">Decisão conferida no anúncio</p>
-              <h3>Estudantes elegíveis</h3>
-              <p>Uma regra do Make consultou o trecho da trilha e reconheceu a matrícula ativa como requisito de formação.</p>
-            </article>
+      <p class="carousel-position" data-of="of" role="status"></p>
+      <div class="study-slides" id="study-slides">
+        <section class="study-proof" id="titulo-cenario" aria-labelledby="passo-titulo-cenario">
+          <div class="proof-head">
+            <h3 id="passo-titulo-cenario">Fetch the job listings</h3>
+            <p>The scenario reads public listings from Greenhouse, checks its history, and identifies internship or junior roles that need screening.</p>
           </div>
-          <p><a class="text-action" href="https://job-boards.greenhouse.io/ifoodcampanhas/jobs/8923244002">Consultar o anúncio de AI Builder <span aria-hidden="true">↗</span></a></p>
+          <figure class="study-figure">
+            <div class="study-frame make-capture make-overview" tabindex="0" role="region" aria-label="Fetch the job listings">
+              <img src="/portfolio/assets/monitor-make-visao-geral.jpg" width="2314" height="167" alt="Overview of the Make scenario showing the HTTP request to the job board, history lookup, screening, and Gmail digest.">
+            </div>
+            <figcaption><span>Screenshot of the module sequence in Make. <span class="scroll-hint">Scroll the screenshot to see the remaining modules.</span></span><a href="/portfolio/assets/monitor-make-visao-geral.jpg">Open full-size image</a></figcaption>
+          </figure>
         </section>
-
-        <section class="case-note" aria-labelledby="titulo-validacao">
-          <h2 id="titulo-validacao">Deduplicação e validação</h2>
-          <p>O histórico do monitor evita reenvios. A triagem foi conferida em anúncios públicos do iFood, e o envio automático do resumo por e-mail foi validado.</p>
+        <section class="study-proof" id="triagem" aria-labelledby="passo-triagem">
+          <div class="proof-head">
+            <h3 id="passo-triagem">Check the requirements for the track</h3>
+            <p>After cleaning the text and isolating the track, the scenario uses AI to extract requirements and applies rules grounded in the listing.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame make-capture" tabindex="0" role="region" aria-label="Check the requirements for the track">
+              <img src="/portfolio/assets/monitor-make-triagem.jpg" width="1920" height="361" alt="Five Make modules that clean the description, select the track and profile, extract facts and requirements, and complete the screening." loading="lazy">
+            </div>
+            <figcaption><span>Close-up of the modules that prepare the text and screen it against the profile. <span class="scroll-hint">Scroll the screenshot to see the remaining modules.</span></span><a href="/portfolio/assets/monitor-make-triagem.jpg">Open full-size image</a></figcaption>
+          </figure>
+        </section>
+        <section class="study-proof" id="resumo" aria-labelledby="passo-resumo">
+          <div class="proof-head">
+            <h3 id="passo-resumo">Record versions and send one digest</h3>
+            <p>The flow records job listings in Google Sheets, consolidates the results into one Gmail message, and marks the send in the history.</p>
+          </div>
+          <figure class="study-figure">
+            <div class="study-frame make-capture" tabindex="0" role="region" aria-label="Record versions and send one digest">
+              <img src="/portfolio/assets/monitor-make-historico-resumo.jpg" width="1948" height="382" alt="Make modules that record a version in Google Sheets, consolidate the updates, send through Gmail, and mark the send." loading="lazy">
+            </div>
+            <figcaption><span>Close-up of the history, aggregation, and email steps. <span class="scroll-hint">Scroll the screenshot to see the remaining modules.</span></span><a href="/portfolio/assets/monitor-make-historico-resumo.jpg">Open full-size image</a></figcaption>
+          </figure>
         </section>
       </div>
     </div>
-  </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+  </section>
+  <div class="study-method">
+    <div class="study-wrap">
+      <section class="project-notes" aria-labelledby="contribuicao">
+        <h2 id="contribuicao">My contribution and design choices</h2>
+        <p>I built this automation for personal use while preparing for iFood’s GenAI selection process. In Make, I connected the public Greenhouse board to Google Sheets and Gmail and defined the checks a listing goes through before it reaches the digest.</p>
+        <p>I used AI to extract requirements for the selected track and Make rules to check the relevant passages before completing the screening. The history stores the processed version so listings already sent can be skipped when their content remains the same.</p>
+      </section>
+      <section class="project-notes" aria-labelledby="titulo-comparacao">
+        <h2 id="titulo-comparacao">What changed after checking the listing</h2>
+        <p>For the AI Builder track, the initial extraction marked a completed degree as mandatory. A rule checked the text for that track and corrected the education requirement to current enrollment.</p>
+        <figure class="source-excerpt">
+          <blockquote><p>Be currently enrolled in a higher education program (bachelor’s, teaching degree, or technology degree) or a technical program in any field.</p></blockquote>
+          <figcaption>Translated excerpt from the iFood GenAI listing saved for the test · Greenhouse 8923244002</figcaption>
+        </figure>
+      </section>
+      <section class="project-notes" aria-labelledby="titulo-validacao">
+        <h2 id="titulo-validacao">What I verified</h2>
+        <p><strong>24 local tests</strong> passed, using three saved public listings and synthetic cases. A repeat run on the unchanged board sent a digest with zero updates, left the history intact, and made zero new AI calls.</p>
+        <p>The checks covered iFood’s public board. Wording changes can still create a new version. Expanding the monitor to other companies would require validating each new source.</p>
+      </section>
+    </div>
+  </div>
+</main><!-- shared:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Antonio Sergio Jr.</span>
+    <nav aria-label="Footer">
+      <a href="/">Résumé</a>
+      <a href="mailto:antoniosergiok@gmail.com">antoniosergiok@gmail.com</a>
       <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
     </nav>
-  </footer>
-</body>
-</html>
+    <p class="footer-credit">
+      <span>Built with <a class="credit-badge" href="https://openai.com/codex/"><img src="/portfolio/assets/tecnologias/logos-openai-icon.svg" width="15" height="15" alt="">Codex</a>.</span>
+      <span>Design guided by Anthropic’s <a class="credit-badge" href="https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"><img src="/portfolio/assets/tecnologias/logos-claude-icon.svg" width="15" height="15" alt="">frontend-design</a> skill.</span>
+    </p>
+  </div>
+</footer>
+<!-- /shared:footer --></body
+  ></html
+>
