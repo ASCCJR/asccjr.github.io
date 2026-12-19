@@ -1,39 +1,51 @@
 # Padrão visual do portfólio
 
-A referência é o [EvidentGraph](https://evidentgraph.github.io/evidence-graph/caso-stripe/). A vitrine, os estudos de caso, as capas e os projetos vinculados devem ter a mesma identidade. No currículo público, aplique a tipografia e as cores a um layout de documento que funcione na tela e na impressão.
+O site adota a direção **Galeria Clara Arquitetônica**: superfícies neutras frias, tipografia expressiva em tinta profunda, divisórias finas de `1px`, espaço negativo generoso e um único acento cromático deliberado. O objetivo é emoldurar as capturas reais dos painéis, diagramas e aplicações com autoridade editorial e zero ruído decorativo.
+
+A fonte única de verdade dos tokens está em [tokens.css](tokens.css), compartilhada entre o currículo ([index.html](index.html)), a vitrine ([portfolio/index.html](portfolio/index.html)) e os estudos de caso em `portfolio/`.
 
 ## Tipografia
 
-- Use **Inter** como fonte principal. Use o arquivo variável disponível em `portfolio/assets/` e `system-ui, sans-serif` como alternativa.
-- Use peso **400** no texto corrido, **600–650** em rótulos e **700–740** em títulos e ações principais. Mantenha a altura de linha do texto corrido entre **1,5 e 1,6**.
-- Use uma fonte monoespaçada para trechos de código, identificadores técnicos e valores que precisam de alinhamento.
+- **Exatamente duas famílias tipográficas**:
+  - **Display (`Space Grotesk`, pesos `500`, `600`, `700`)** para wordmark da navegação, títulos `<h1>`, `<h2>` e `<h3>`, com tracking negativo (`-0.015em` a `-0.042em`).
+  - **Corpo e interface (`Inter`, arquivo variável local em `portfolio/assets/inter-latin-wght-normal.woff2`)** com `font-variant-numeric: tabular-nums` (`.tabular`) para datas, métricas e contagens, dispensando uma terceira fonte monoespaçada.
+- **Disciplina estrita de 3 tamanhos no corpo abaixo do hero**:
+  - `--text-heading` (`clamp(1.5rem, 2.5vw, 2.125rem)`): títulos de seção (`<h2>`) e projetos em palco de destaque. No currículo, `--cv-heading` (`1.25rem`) adapta a escala ao documento.
+  - `--text-body` (`1rem`): parágrafos, listas, descrições, subtítulos `<h3>` (diferenciados por família Display, peso `700` e cor `--ink`) e botões principais.
+  - `--text-sm` (`0.875rem`): links de navegação, linhas de metadados/stack, legendas e rodapé. Nunca utilizar texto menor que `14px` na tela.
+- Mantenha rótulos de interface em *sentence case* (sem `ALL CAPS` com espaçamento esticado), parágrafos de leitura com medida máxima próxima de `65ch` e títulos inteiros sem quebras artificiais.
 
 ## Cores
 
-| Cor | Hex | Uso |
+| Token | Hex | Uso |
 | --- | --- | --- |
-| Azul-marinho | `#1C1D2F` | Texto principal, navegação, área de destaque e painéis de código |
-| Azul | `#3A58EE` | Ação principal, foco e série principal de gráficos |
-| Azul escuro | `#2945CF` | Links em fundo claro e ação principal ao passar o cursor |
-| Lilás claro | `#EDF0FF` | Seleção, realces e fundos secundários |
-| Lilás de destaque | `#B7C2FF` | Texto em destaque sobre azul-marinho |
-| Cinza muito claro | `#F6F6FA` | Fundo da página |
-| Branco | `#FFFFFF` | Cartões, tabelas e áreas de leitura |
-| Cinza arroxeado | `#53556D` | Texto secundário em fundo claro |
-| Borda | `#DFDFEB` | Divisórias e contornos em fundo claro |
-| Violeta | `#8B75CF` | Série de entregas na data prometida |
-| Laranja | `#B96647` | Sinalização de atrasos no Copiloto |
+| `--bg` | `#F5F6F8` | Fundo principal da página (pedra arquitetônica clara) |
+| `--surface` | `#FFFFFF` | Molduras de mídia, folha do currículo e painéis de leitura |
+| `--surface-subtle` | `#EBEEF4` | Abertura dos estudos de caso, trilhos segmentados e fundo do leitor PDF |
+| `--ink` | `#111318` | Tinta profunda para títulos, texto principal e wordmark |
+| `--ink-muted` | `#4A505F` | Texto secundário, legendas e metadados (contraste > 7:1) |
+| `--rule` | `#D6DBE5` | Divisórias finas de `1px` e bordas discretas |
+| `--rule-strong` | `#B4BDCE` | Realce de bordas em foco ou hover |
+| `--accent` | `#1849D6` | Único acento cromático: ação principal, links e foco (contraste ~7:1) |
+| `--accent-strong` | `#1034A6` | Estado hover e ativo do acento |
+| `--accent-tint` | `#E8EEFF` | Destaque sutil para blocos verificados em comparações |
 
-Mantenha cada estado de gráfico identificado por texto e pela legenda. Reserve cores de marca aos logotipos correspondentes. A cor de destaque dos projetos é o azul.
+## Layout, mídia e padrões evitados
 
-## Layout e imagens
-
-- Use fundo claro, cartões brancos com borda fina, cantos de **14–18 px** e espaçamento consistente. Use o azul-marinho no cabeçalho e o padrão pontilhado discreto nas áreas de destaque da vitrine.
-- Mostre o que o projeto faz em um título claro, um parágrafo curto e uma ação específica. Descreva a entrega em linguagem de produto e abra estudos de caso com a imagem ou comparação que melhor demonstra o resultado.
-- Use capturas reais da versão publicada e diagramas na paleta acima. Mantenha dados simulados identificados. Atualize a capa quando a interface publicada mudar e preserve a legibilidade do diagrama em tamanho original.
-- Em telas largas, coloque projetos em destaque lado a lado e distribua evidências e explicações em colunas nos estudos de caso. Empilhe as colunas em telas estreitas.
+- **Abertura coerente com o formato e cabeçalho único**:
+  - Todas as páginas (`/`, `/portfolio/` e estudos de caso) compartilham exatamente o mesmo cabeçalho `.site-header` definido em [tokens.css](tokens.css), com wordmark à esquerda e links `Projetos`, `Currículo` e `GitHub` à direita.
+  - A vitrine (`/portfolio/`) abre com hero claro sangrando desde `y = 0`, título monumental em inglês (`Data, Automation & Applied AI`), uma ação principal e um palco visual interativo com seletor segmentado.
+  - O currículo (`/`) abre diretamente na folha tipográfica de documento, com botão `Imprimir / PDF` no cabeçalho interno da folha (oculto junto ao `.site-header` em `@media print`) e regras de impressão em [style.css](style.css).
+- **Ritmo em duas camadas na vitrine**: galeria editorial uniforme em duas colunas (`16:9`) para os projetos selecionados com evidências visuais e índice estruturado com divisórias `1px` para repositórios e experimentos.
+- **Zero poluição decorativa**:
+  - Inicie seções diretamente com `<h1>`, `<h2>` ou `<h3>` (sem eyebrows/kickers acima de títulos).
+  - Não utilize chips, pílulas ou badges não interativos para listar tecnologias; apresente a stack em linha tipográfica plana (`.meta-line`).
+  - Use no máximo um botão CTA principal por bloco de conteúdo e controles segmentados conectados (`.segmented`) para filtros ou alternância de telas.
+  - Evite caixas aninhadas dentro de caixas e numeração decorativa artificial.
+- **Movimento calibrado**: nomeie explicitamente as propriedades em `transition` (`160ms–220ms`, `cubic-bezier(0.22, 1, 0.36, 1)`) e respeite `@media (prefers-reduced-motion: reduce)`.
+- **Evidências reais e cliques intuitivos**: preserve capturas autênticas das versões publicadas, mantenha dados simulados sempre identificados nas legendas e torne clicáveis todas as imagens de projeto, títulos e figuras dos estudos de caso (com destaque sutil de borda e escala no hover).
 
 ## Antes de publicar
 
-- Confira a vitrine, as capas, as páginas dos projetos e os links no computador e no celular.
-- Confira contraste, foco de teclado, texto alternativo e legibilidade. Use `portfolio/style.css` como referência dos valores aplicados no site e verifique os mesmos valores nos projetos com publicação própria.
+- Sirva o repositório localmente por HTTP para testar fontes, caminhos absolutos, filtro segmentado e o leitor PDF.js do LH Nautical.
+- Confira desktop (abertura e seções até o rodapé) e mobile (`390×844`): navegação em linha única, separação do cabeçalho ao rolar, zero estouro horizontal, contraste WCAG AA, foco visível de teclado e visualização de impressão do currículo.

@@ -3,55 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Relatório executivo do LH Nautical para leitura no portfólio de Antonio Sergio.">
-  <meta name="theme-color" content="#1c1d2f">
+  <meta name="description" content="Relatório executivo e dashboard do projeto LH Nautical para leitura no portfólio de Antonio Sergio Jr.">
+  <meta name="theme-color" content="#f5f6f8">
   <link rel="canonical" href="https://asccjr.github.io/portfolio/lh-nautical/">
-  <link rel="stylesheet" href="../style.css?rev=colunas-sla">
-  <link rel="stylesheet" href="reader.css?rev=rolagem">
-  <script type="module" src="reader.js?rev=rolagem"></script>
-  <title>LH Nautical — Relatório executivo | Antonio Sergio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../../tokens.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="reader.css">
+  <script type="module" src="../portfolio.js"></script>
+  <script type="module" src="reader.js"></script>
+  <title>LH Nautical: relatório executivo | Antonio Sergio Jr.</title>
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
+
+  <header class="site-header" data-header>
     <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
+      <a class="brand" href="/portfolio/">Antonio Sergio Jr.</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/portfolio/#projetos" aria-current="page">Projetos</a>
+        <a href="/">Currículo</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
       </nav>
     </div>
   </header>
+
   <main id="conteudo">
-    <section class="hero case-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
+    <section class="case-hero" aria-labelledby="titulo">
+      <div class="wrap case-hero-inner">
+        <a class="back-link" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
         <h1 id="titulo">LH Nautical</h1>
-        <p>Relatório executivo sobre rentabilidade, previsão de demanda e sistema de recomendação.</p>
+        <p class="case-summary">Pipeline ponta a ponta no Databricks com análise de rentabilidade em câmbio PTAX, previsão de demanda e sistema de recomendação que levou à aprovação no Programa Lighthouse da Indicium.</p>
+        <p class="meta-line">Databricks · PySpark · Delta Lake · Streamlit · API PTAX do Banco Central · <a href="https://github.com/ASCCJR/Indicium_LH_Nautical">Repositório no GitHub <span aria-hidden="true">↗</span></a></p>
+        <div class="case-controls">
+          <a class="btn-primary" href="https://lh-nautical-dashboard.streamlit.app/">Abrir dashboard Streamlit <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
     <div class="wrap case-content">
-      <section class="card report-reader" aria-labelledby="report-title">
+      <section class="case-section" aria-labelledby="titulo-dashboard">
+        <h2 id="titulo-dashboard">Visão executiva no dashboard</h2>
+        <p class="tabular">A integração com a API PTAX do Banco Central revelou margem bruta real de -5,3% (prejuízo de R$ 138,8 milhões) sobre 9.895 transações, além da comparação de 5 modelos de demanda (MAPE de 8,1% no Naive Sazonal) e sistema de recomendação ajustado por margem.</p>
+        <figure class="figure-plate">
+          <a class="media-link" href="../assets/lh-nautical-dashboard.jpg" aria-label="Abrir captura do dashboard LH Nautical em tamanho original">
+            <img src="../assets/lh-nautical-dashboard.jpg" alt="Dashboard executivo do LH Nautical no Streamlit mostrando receita, custo, lucro negativo de 138,8 milhões, margem de -5,3% e gráfico mensal de câmbio." width="1920" height="946" fetchpriority="high">
+          </a>
+          <figcaption>
+            <span>Captura da versão publicada no Streamlit com camadas Bronze, Silver e Gold.</span>
+            <a href="../assets/lh-nautical-dashboard.jpg">Abrir captura original <span aria-hidden="true">↗</span></a>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="report-reader" aria-labelledby="report-title">
         <div class="report-toolbar">
-          <h2 id="report-title">Relatório executivo</h2>
-          <a class="report-original" href="../assets/lh-nautical-relatorio-executivo.pdf">Abrir PDF original <span aria-hidden="true">↗</span></a>
+          <div class="report-heading">
+            <h2 id="report-title">Relatório executivo</h2>
+            <p class="report-status tabular" id="report-status" role="status"></p>
+          </div>
+          <a class="inline-cta report-original" href="../assets/lh-nautical-relatorio-executivo.pdf">Abrir PDF original <span aria-hidden="true">↗</span></a>
         </div>
         <div class="report-content">
-          <p class="report-status" id="report-status" role="status"></p>
           <div class="report-pages"></div>
-          <noscript><p class="report-empty">Use o link “Abrir PDF original” para ler o documento com o JavaScript desativado.</p></noscript>
+          <noscript><p class="report-empty">Use o link "Abrir PDF original" para ler o documento com o JavaScript desativado.</p></noscript>
         </div>
       </section>
     </div>
   </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
-      <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
-    </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Antonio Sergio Castro de Carvalho Junior</p>
+      <nav aria-label="Links do rodapé">
+        <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
+        <a href="/">Currículo</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

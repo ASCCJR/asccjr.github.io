@@ -3,309 +3,276 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Projetos de análise de dados, automação e IA aplicada de Antonio Sergio.">
-  <meta name="theme-color" content="#1c1d2f">
+  <meta name="description" content="Portfólio de Antonio Sergio Jr.: engenharia analítica, automação de fluxos e IA aplicada com evidências reais.">
+  <meta name="theme-color" content="#f5f6f8">
   <link rel="canonical" href="https://asccjr.github.io/portfolio/">
-  <link rel="stylesheet" href="style.css?rev=vale-premiacao">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="portfolio.js"></script>
   <title>Antonio Sergio Jr. | Data, Automation &amp; Applied AI</title>
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
+
+  <header class="site-header" data-header>
     <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
+      <a class="brand" href="/portfolio/">Antonio Sergio Jr.</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#projetos" aria-current="page">Projetos</a>
+        <a href="/">Currículo</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
       </nav>
     </div>
   </header>
+
   <main id="conteudo">
-    <section class="hero home-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <div class="home-intro">
-          <h1 id="titulo" lang="en">Data, Automation<br class="desktop-break"> <span>&amp; Applied AI</span></h1>
-          <p class="hero-name">Antonio Sergio Jr.</p>
-          <p class="hero-description" lang="en">AI Resident at SiDi | Databricks &amp; Claude Certified Associate | Analytics &amp; AI</p>
+    <section class="home-hero" aria-labelledby="titulo">
+      <div class="wrap hero-shell">
+        <div class="hero-copy">
+          <h1 id="titulo" lang="en">Data, Automation &amp; Applied AI</h1>
+          <a class="btn-primary hero-cta" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
         </div>
-        <a class="action hero-action" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
+
+        <div class="hero-stage" data-stage>
+          <div class="stage-bar">
+            <div class="segmented" role="tablist" aria-label="Destaques visuais do portfólio">
+              <button type="button" role="tab" id="tab-copiloto" aria-selected="true" aria-controls="panel-copiloto" data-stage-tab="copiloto">Copiloto de Entregas</button>
+              <button type="button" role="tab" id="tab-slas" aria-selected="false" aria-controls="panel-slas" data-stage-tab="slas">Painel de SLAs</button>
+              <button type="button" role="tab" id="tab-operacoes" aria-selected="false" aria-controls="panel-operacoes" data-stage-tab="operacoes">Central de Operações</button>
+            </div>
+            <p class="stage-caption" data-stage-caption>Painel de pontualidade com chat conectado aos pedidos da Olist.</p>
+          </div>
+
+          <div class="stage-viewport">
+            <figure class="stage-panel is-active" id="panel-copiloto" role="tabpanel" aria-labelledby="tab-copiloto" data-stage-panel="copiloto" data-caption="Painel de pontualidade com chat conectado aos pedidos da Olist.">
+              <a class="media-link" href="https://portfolio-antonio-sergio.vercel.app/copiloto" aria-label="Abrir painel e chat do Copiloto de Entregas">
+                <img src="assets/copiloto-entregas.jpg?rev=rota-confirmada" alt="Painel do Copiloto com o resumo de 717 entregas da Olist no Maranhão e gráficos mensais de pontualidade." width="1440" height="876" fetchpriority="high">
+              </a>
+            </figure>
+            <figure class="stage-panel" id="panel-slas" role="tabpanel" aria-labelledby="tab-slas" data-stage-panel="slas" data-caption="Acompanhamento mensal de SLAs de primeira resposta e resolução no Freshservice." hidden>
+              <a class="media-link" href="painel-de-slas/" aria-label="Abrir estudo de caso do Painel de SLAs de atendimento">
+                <img src="assets/data-governance-ticket-support.png" alt="Aba Ticket Support com indicadores de SLA, volume mensal e recortes de chamados simulados." width="1280" height="1016" loading="lazy">
+              </a>
+            </figure>
+            <figure class="stage-panel" id="panel-operacoes" role="tabpanel" aria-labelledby="tab-operacoes" data-stage-panel="operacoes" data-caption="Ordens de manutenção integradas da API Fracttal ao Power BI no setor de energia." hidden>
+              <a class="media-link" href="central-operacoes/" aria-label="Abrir estudo de caso da Central de Operações de Manutenção">
+                <img src="assets/central-operacoes.png" alt="Central de Operações com ordens de manutenção por unidade, disponibilidade da equipe e execução semanal." width="1440" height="900" loading="lazy">
+              </a>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="wrap gallery" id="projetos" aria-labelledby="titulo-projetos">
-      <h2 id="titulo-projetos">Projetos</h2>
-      <div class="featured-grid">
-        <article class="card feature">
-          <div class="feature-copy">
-            <p class="category" lang="en">Logistics</p>
-            <h3>Copiloto de Entregas</h3>
-            <p>Painel de pontualidade com dados históricos da Olist. O chat consulta o recorte ativo do painel e vincula as respostas aos pedidos correspondentes.</p>
-            <div class="feature-actions">
-              <a class="action primary" href="https://portfolio-antonio-sergio.vercel.app/copiloto">Abrir painel e chat <span aria-hidden="true">↗</span></a>
-              <a class="action secondary" href="https://github.com/ASCCJR/copiloto-de-entregas"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>Código no GitHub</a>
-            </div>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Next.js</li>
-              <li>TypeScript</li>
-              <li>OpenAI API</li>
-              <li>Vercel</li>
-            </ul>
+    <section class="wrap portfolio-section" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="section-head">
+        <h2 id="titulo-projetos">Projetos selecionados</h2>
+        <div class="filter-bar">
+          <div class="segmented" role="tablist" aria-label="Filtrar projetos por área" data-filter-group>
+            <button type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="ia">IA e automação</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="dados">Dados e BI</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="ml">Machine learning</button>
           </div>
-          <div class="feature-visual">
-            <img src="assets/copiloto-entregas.jpg?rev=rota-confirmada" alt="Painel do Copiloto com a marca Rota confirmada no cabeçalho e o resumo de 717 entregas da Olist no Maranhão." width="1440" height="876">
+          <p class="filter-count tabular" data-filter-count aria-live="polite">14 projetos</p>
+        </div>
+      </div>
+
+      <div class="exhibit-grid" data-group="exhibit">
+        <article class="exhibit" data-project data-area="ia">
+          <figure class="exhibit-media media-top">
+            <a class="media-link" href="https://portfolio-antonio-sergio.vercel.app/copiloto" aria-label="Abrir painel e chat do Copiloto de Entregas">
+              <img src="assets/copiloto-entregas.jpg?rev=rota-confirmada" alt="Painel do Copiloto de Entregas com a marca Rota confirmada e o resumo de 717 entregas da Olist no Maranhão." width="1440" height="876" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="https://portfolio-antonio-sergio.vercel.app/copiloto">Copiloto de Entregas</a></h3>
+            <p>Painel de pontualidade com dados históricos da Olist. O chat escolhe consultas no servidor, aplica o recorte ativo do painel e vincula as respostas aos pedidos correspondentes.</p>
+            <p class="meta-line">Next.js · TypeScript · OpenAI API · Vercel · <a href="https://github.com/ASCCJR/copiloto-de-entregas">Código no GitHub <span aria-hidden="true">↗</span></a></p>
+            <a class="inline-cta" href="https://portfolio-antonio-sergio.vercel.app/copiloto">Abrir painel e chat <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="card feature feature-revez">
-          <div class="feature-copy">
-            <p class="category" lang="en">Collaboration</p>
-            <h3>Revez</h3>
-            <p>Automação de entregas no Slack. O fluxo concentra consultas, revisão, pedidos de ajuste e aprovação, com a próxima ação e a versão vinculadas à tarefa.</p>
-            <a class="action primary" href="revez/">Ver fluxo no Slack <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Slack</li>
-              <li>Make</li>
-              <li>Google Sheets</li>
-              <li>IA generativa</li>
-            </ul>
+        <article class="exhibit" data-project data-area="ml">
+          <figure class="exhibit-media media-dark-contain">
+            <a class="media-link" href="programa-desenvolver-vale/" aria-label="Abrir estudo de caso Antecipação de alertas críticos em frota de mineração">
+              <img src="assets/vale-monitoramento-dispositivos.png" alt="Monitoramento da frota exibido simultaneamente em TV com o Genie aberto ao lado do painel Acompanhamento, iPad com a aba Equipamento e celular com o Histórico." width="1860" height="846" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="programa-desenvolver-vale/">Antecipação de alertas críticos em frota de mineração</a></h3>
+            <p>Solução em Databricks com telemetria, dbt, LightGBM, MLflow, dashboard AI/BI e Genie para priorizar caminhões em uma janela futura de até quatro horas. 1º lugar no Programa Desenvolver 2026 da Vale.</p>
+            <p class="meta-line">Databricks · PySpark · dbt · LightGBM · MLflow · Genie · <a href="https://github.com/ASCCJR/Monitoramento_da_Frota">Repositório <span aria-hidden="true">↗</span></a></p>
+            <a class="inline-cta" href="programa-desenvolver-vale/">Ver projeto premiado <span aria-hidden="true">→</span></a>
           </div>
-          <div class="feature-visual revez-visual">
-            <img src="assets/revez-capa.png" alt="Capa do Revez. Slack, Make e Google Sheets acompanham a revisão, os ajustes e a aprovação antes da publicação simulada." width="1536" height="1024" loading="lazy">
+        </article>
+
+        <article class="exhibit" data-project data-area="ia">
+          <figure class="exhibit-media media-revez">
+            <a class="media-link" href="revez/" aria-label="Abrir estudo de caso do Revez">
+              <img src="assets/revez-capa.png" alt="Capa ilustrada do Revez mostrando Slack, Make e Google Sheets acompanhando revisão, ajustes e aprovação." width="1536" height="1024" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="revez/">Revez</a></h3>
+            <p>Automação de entregas no Slack. O fluxo concentra consultas, revisão, pedidos de ajuste e aprovação, mantendo a versão e a próxima ação vinculadas à tarefa.</p>
+            <p class="meta-line">Slack · Make · Google Sheets · IA generativa</p>
+            <a class="inline-cta" href="revez/">Ver estudo de caso <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="ia">
+          <figure class="exhibit-media media-marine-contain">
+            <a class="media-link" href="https://github.com/ASCCJR/ds-ai-workflow" aria-label="Abrir repositório do DS-AI Workflow no GitHub">
+              <img src="assets/ds-ai-workflow-banner.png" alt="Banner do DS-AI Workflow ilustrando arquitetura Medalhão em camadas Bronze, Silver e Gold integrada a código Python, gráficos e tabelas auditáveis em texto." width="1344" height="476" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="https://github.com/ASCCJR/ds-ai-workflow">DS-AI Workflow</a></h3>
+            <p>Template enxuto para projetos de ciência de dados, EDA e machine learning com fluxo híbrido humano e IA: notebooks pareados via Jupytext, visualizações auditáveis em texto, arquitetura Medalhão anti-leakage e ambiente reproduzível com uv.</p>
+            <p class="meta-line">Python · Jupytext · uv · scikit-learn · pytest</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/ds-ai-workflow">Ver repositório <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="dados">
+          <figure class="exhibit-media media-top">
+            <a class="media-link" href="painel-de-slas/" aria-label="Abrir estudo de caso do Painel de SLAs de atendimento">
+              <img src="assets/data-governance-ticket-support.png" alt="Mockup da aba Ticket Support com indicadores de SLA de primeira resposta e resolução, volume mensal e recortes de chamados." width="1280" height="1016" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="painel-de-slas/">Painel de SLAs de atendimento</a></h3>
+            <p>Indicadores de primeira resposta e resolução modelados em Databricks e dbt Core para avaliar se prestadores terceirizados cumprem os prazos contratuais, inclusive nos chamados urgentes.</p>
+            <p class="meta-line">Freshservice · Power BI · SQL · dbt Core · Databricks</p>
+            <a class="inline-cta" href="painel-de-slas/">Ver painel e detalhes <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="ml">
+          <figure class="exhibit-media">
+            <a class="media-link" href="https://github.com/ASCCJR/One_Bank_Churn_Prediction" aria-label="Abrir repositório One Bank: predição de churn no GitHub">
+              <img src="assets/one-bank-capa.svg" alt="Capa editorial do One Bank mostrando economia líquida de R$ 776,3 mil com ROI de 395,7% e ranking dos cinco principais drivers de churn no SHAP global." width="1280" height="720" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="https://github.com/ASCCJR/One_Bank_Churn_Prediction">One Bank: predição de churn</a></h3>
+            <p>Arquitetura modular com DS-AI Workflow, remoção de data leakage, XGBoost calibrado em validação cruzada estratificada, otimização de limiar out-of-fold, interpretabilidade por SHAP e simulação de ROI na mesma base contábil.</p>
+            <p class="meta-line">Python · scikit-learn · XGBoost · SHAP · pytest</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/One_Bank_Churn_Prediction">Ver repositório <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="dados">
+          <figure class="exhibit-media">
+            <a class="media-link" href="https://github.com/ASCCJR/Online_Retail_EDA" aria-label="Abrir repositório Online Retail Analytics no GitHub">
+              <img src="assets/online-retail-capa.svg" alt="Capa editorial do Online Retail Analytics destacando que 29,8% dos clientes Campeões geram 75% da receita líquida de £9,77 milhões, curva sazonal de 2011 e segmentação RFM." width="1280" height="720" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="https://github.com/ASCCJR/Online_Retail_EDA">Online Retail Analytics</a></h3>
+            <p>Análise de varejo sobre 541 mil transações em arquitetura Medalhão (Parquet) com DS-AI Workflow, segmentação RFM líquida, auditoria de estornos no mesmo dia, sazonalidade e regras de Market Basket.</p>
+            <p class="meta-line">Python · pandas · Parquet · seaborn · statsmodels</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/Online_Retail_EDA">Ver repositório <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="dados">
+          <figure class="exhibit-media media-top">
+            <a class="media-link" href="central-operacoes/" aria-label="Abrir estudo de caso da Central de Operações de Manutenção">
+              <img src="assets/central-operacoes.png" alt="Mockup da Central de Operações com ordens de manutenção por unidade, disponibilidade da equipe e execução semanal." width="1440" height="900" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="central-operacoes/">Central de Operações de Manutenção</a></h3>
+            <p>Painel desenvolvido na etapa prática do EmbarcaTech para acompanhar centenas de ordens de manutenção por mês no setor de energia, identificar atrasos por unidade e comparar a execução semanal.</p>
+            <p class="meta-line">API Fracttal · Power Query · DAX · Power BI</p>
+            <a class="inline-cta" href="central-operacoes/">Ver painel e integração <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="exhibit" data-project data-area="dados">
+          <figure class="exhibit-media media-dark">
+            <a class="media-link" href="lh-nautical/" aria-label="Abrir estudo de caso e relatório executivo do LH Nautical">
+              <img src="assets/lh-nautical-lighthouse-aprovacao.png" alt="Arte de aprovação da Indicium no Programa Lighthouse de 2026 com a mensagem the spot is yours." width="2000" height="1125" loading="lazy">
+            </a>
+          </figure>
+          <div class="exhibit-body">
+            <h3><a class="title-link" href="lh-nautical/">LH Nautical</a></h3>
+            <p>Teste técnico que levou à aprovação na turma 2026.5 do programa Lighthouse da Indicium. O pipeline integra vendas e câmbio PTAX em camadas Bronze, Silver e Gold para analisar rentabilidade e demanda.</p>
+            <p class="meta-line">Databricks · PySpark · Delta Lake · Streamlit · <a href="https://lh-nautical-dashboard.streamlit.app/">Dashboard <span aria-hidden="true">↗</span></a> · <a href="https://github.com/ASCCJR/Indicium_LH_Nautical">Repositório <span aria-hidden="true">↗</span></a></p>
+            <a class="inline-cta" href="lh-nautical/">Ler relatório executivo <span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
 
-      <div class="grid">
-        <article class="card project">
-          <div class="preview vale-cover">
-            <div class="vale-cover-body">
-              <ol class="mini-flow" aria-label="Fluxo de previsão do risco de alertas">
-                <li>Histórico da frota</li>
-                <li class="flow-current">LightGBM</li>
-                <li>Risco de alerta <span>até 4 horas</span></li>
-              </ol>
-              <p>1º lugar · Programa Desenvolver 2026</p>
+      <section class="archive-section" aria-labelledby="titulo-repositorios" data-group="archive">
+        <div class="archive-head">
+          <h2 id="titulo-repositorios">Repositórios e experimentos</h2>
+        </div>
+
+        <ul class="archive-list">
+          <li class="archive-row" data-project data-area="ia">
+            <div class="archive-title">
+              <h3><a class="title-link" href="https://evidentgraph.github.io/evidence-graph/caso-stripe/">EvidentGraph</a></h3>
+              <p class="meta-line">FastAPI · SQLite · OpenTelemetry · OpenAPI</p>
             </div>
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Data Science</p>
-            <h3>Antecipação de alertas críticos em frota de mineração</h3>
-            <p>Pipeline de machine learning para estimar o risco de alertas críticos em frota de mineração em uma janela de até quatro horas. Projeto premiado no Programa Desenvolver 2026 da Vale.</p>
-            <a class="text-action" href="programa-desenvolver-vale/">Ver projeto premiado <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Python</li>
-              <li>Databricks</li>
-              <li>LightGBM</li>
-            </ul>
-          </div>
-        </article>
+            <p class="archive-desc">Análise de impacto de mudanças em contratos de API. O caso Stripe compara duas versões do contrato OpenAPI e mapeia campos alterados, consumidores simulados e evidências de dependência.</p>
+            <a class="inline-cta" href="https://evidentgraph.github.io/evidence-graph/caso-stripe/">Abrir caso Stripe <span aria-hidden="true">↗</span></a>
+          </li>
 
-        <article class="card project">
-          <div class="preview graph-preview">
-            <img src="assets/evidentgraph.jpg" alt="Mapa que liga versões do contrato da Stripe a campos documentados e leitores simulados." width="1142" height="648" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">API Contracts</p>
-            <h3>EvidentGraph</h3>
-            <p>Análise de impacto de mudanças em contratos de API. O caso Stripe compara versões do contrato e mapeia campos alterados, consumidores simulados e evidências de dependência.</p>
-            <a class="text-action" href="https://evidentgraph.github.io/evidence-graph/caso-stripe/">Abrir caso Stripe <span aria-hidden="true">↗</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>FastAPI</li>
-              <li>SQLite</li>
-              <li>OpenTelemetry</li>
-              <li>OpenAPI</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="preview flow-preview">
-            <ol class="mini-flow" aria-label="Etapas do monitor">
-              <li>API Greenhouse</li>
-              <li class="flow-current">Requisitos por trilha</li>
-              <li>Resumo por e-mail</li>
-            </ol>
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Job Search Automation</p>
-            <h3>Monitor de Vagas</h3>
-            <p>Automação que coleta vagas públicas, extrai os requisitos de cada trilha e envia um resumo por e-mail, com controle de duplicatas.</p>
-            <a class="text-action" href="monitor-de-vagas/">Ver funcionamento <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Make</li>
-              <li>Greenhouse API</li>
-              <li>Google Sheets</li>
-              <li>Gmail</li>
-              <li>IA generativa</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="preview notebook-preview">
-            <img src="assets/fluxo-analise-jupytext.png?rev=paleta" alt="Fluxo de análise com Claude, um script Python, Jupytext e um notebook com gráfico." width="1672" height="941" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Data Science</p>
-            <h3>Análise exploratória com Jupytext</h3>
-            <p>Fluxo de exploração de dados em que o código Python gera o gráfico para o notebook e uma descrição textual dos mesmos dados para o Claude.</p>
-            <a class="text-action" href="analise-com-jupytext/">Ver fluxo de análise <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Python</li>
-              <li>Matplotlib</li>
-              <li>Jupytext</li>
-              <li>Claude</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="preview dashboard-preview">
-            <img src="assets/data-governance-ticket-support.png" alt="Aba Ticket Support com indicadores de SLA, volume mensal e recortes de chamados simulados." width="1280" height="1016" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Analytics Engineering &amp; BI</p>
-            <h3>Painel de SLAs de atendimento</h3>
-            <p>Indicadores de primeira resposta e resolução para avaliar se prestadores terceirizados cumprem os prazos contratuais, inclusive nos chamados urgentes.</p>
-            <a class="text-action" href="painel-de-slas/">Ver painel e detalhes <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Freshservice</li>
-              <li>Power BI</li>
-              <li>SQL</li>
-              <li>dbt Core</li>
-              <li>Databricks</li>
-              <li>Figma</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="preview dashboard-preview">
-            <img src="assets/central-operacoes.png" alt="Central de Operações com ordens de manutenção por unidade e execução semanal em um mockup com dados simulados." width="1440" height="900" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Analytics Engineering &amp; BI</p>
-            <h3>Central de Operações de Manutenção</h3>
-            <p>Painel para acompanhar ordens de manutenção em uma empresa do setor de energia, identificar atrasos por unidade e comparar a execução semanal com o plano.</p>
-            <a class="text-action" href="central-operacoes/">Ver painel e integração <span aria-hidden="true">→</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>API Fracttal</li>
-              <li>Power Query</li>
-              <li>DAX</li>
-              <li>Power BI</li>
-              <li>Figma</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="preview approval-preview">
-            <img src="assets/lh-nautical-lighthouse-aprovacao.png" alt="Arte de aprovação da Indicium no Lighthouse Program de 2026, com a mensagem em inglês “the spot is yours!”." width="2000" height="1125" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">Data Engineering</p>
-            <h3>LH Nautical</h3>
-            <p>Teste técnico que levou à aprovação na turma 2026.5 do programa de trainee Lighthouse da Indicium. O pipeline integra vendas e câmbio PTAX em camadas Bronze, Silver e Gold para analisar a rentabilidade.</p>
-            <div class="project-links">
-              <a class="text-action" href="lh-nautical/">Ler relatório executivo</a>
-              <a class="text-action" href="https://lh-nautical-dashboard.streamlit.app/">Abrir dashboard <span aria-hidden="true">↗</span></a>
-              <a class="text-action" href="https://github.com/ASCCJR/Indicium_LH_Nautical">Ver repositório <span aria-hidden="true">↗</span></a>
+          <li class="archive-row" data-project data-area="ml">
+            <div class="archive-title">
+              <h3><a class="title-link" href="https://huggingface.co/spaces/asccjr/Chatbot_NLP">Chatbot NLP para e-commerce</a></h3>
+              <p class="meta-line">NLTK · scikit-learn · BERT · Gradio · <a href="https://github.com/ASCCJR/Chatbot_NLP">Repositório <span aria-hidden="true">↗</span></a></p>
             </div>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Databricks</li>
-              <li>PySpark</li>
-              <li>Delta Lake</li>
-              <li>Streamlit</li>
-              <li>API do Banco Central</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="project-copy">
-            <p class="category" lang="en">Data Science</p>
-            <h3>One Bank — Churn Prediction</h3>
-            <p>Comparação de modelos de churn com validação cruzada, explicação por SHAP e simulação de retorno financeiro.</p>
-            <a class="text-action" href="https://github.com/ASCCJR/One_Bank_Churn_Prediction">Ver repositório <span aria-hidden="true">↗</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>scikit-learn</li>
-              <li>XGBoost</li>
-              <li>SHAP</li>
-              <li>SMOTE</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="project-copy">
-            <p class="category" lang="en">Data Science</p>
-            <h3>Online Retail Analytics</h3>
-            <p>Análise de varejo com segmentação RFM, sazonalidade e investigação de anomalias financeiras.</p>
-            <a class="text-action" href="https://github.com/ASCCJR/Online_Retail_EDA">Ver repositório <span aria-hidden="true">↗</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Python</li>
-              <li>pandas</li>
-              <li>seaborn</li>
-              <li>statsmodels</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="project-copy">
-            <p class="category" lang="en">MLOps</p>
-            <h3>Sentimento em Foco</h3>
-            <p>Comparação de três modelos de sentimento com métricas registradas no MLflow e predições em lote por API.</p>
-            <a class="text-action" href="https://github.com/ASCCJR/sentiment-analysis-mlops">Ver repositório <span aria-hidden="true">↗</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>Python</li>
-              <li>MLflow</li>
-              <li>FastAPI</li>
-              <li>Gradio</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="project-copy">
-            <p class="category" lang="en">Computer Vision</p>
-            <h3>Caderno de Visão Computacional</h3>
-            <p>Aplicação que processa vídeos e extrai indicadores de varejo, como fluxo de pessoas e ocupação.</p>
-            <a class="text-action" href="https://github.com/ASCCJR/caderno-visao-computacional">Ver repositório <span aria-hidden="true">↗</span></a>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>YOLO11</li>
-              <li>OpenCV</li>
-              <li>CLIP</li>
-              <li>PyTorch</li>
-              <li>Gradio</li>
-            </ul>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="preview dashboard-preview">
-            <img src="assets/chatbot-nlp-conversa.jpg" alt="Conversa de demonstração em que o Chatbot NLP identifica uma reclamação, extrai o valor informado e sinaliza o encaminhamento para atendimento humano." width="861" height="431" loading="lazy">
-          </div>
-          <div class="project-copy">
-            <p class="category" lang="en">NLP</p>
-            <h3>Chatbot NLP — E-commerce</h3>
-            <p>Chatbot com classificação de intenções, reconhecimento de entidades, busca em FAQ e análise de sentimento.</p>
-            <div class="project-links">
-              <a class="text-action" href="https://huggingface.co/spaces/asccjr/Chatbot_NLP">Abrir chatbot <span aria-hidden="true">↗</span></a>
-              <a class="text-action" href="https://github.com/ASCCJR/Chatbot_NLP">Ver repositório <span aria-hidden="true">↗</span></a>
+            <p class="archive-desc">Atendimento automatizado com classificação de intenções, reconhecimento de entidades por regras, busca em FAQ e análise de sentimento com BERT, publicado no Hugging Face Spaces.</p>
+            <a class="inline-cta" href="https://huggingface.co/spaces/asccjr/Chatbot_NLP">Abrir demonstração <span aria-hidden="true">↗</span></a>
+          </li>
+
+          <li class="archive-row" data-project data-area="ml">
+            <div class="archive-title">
+              <h3><a class="title-link" href="https://github.com/ASCCJR/sentiment-analysis-mlops">Sentimento em Foco</a></h3>
+              <p class="meta-line">Python · MLflow · FastAPI · Gradio</p>
             </div>
-            <ul class="stack-badges" aria-label="Tecnologias utilizadas">
-              <li>NLTK</li>
-              <li>scikit-learn</li>
-              <li>BERT</li>
-              <li>Gradio</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-      <a class="text-action" lang="en" href="https://github.com/ASCCJR/ASCCJR/blob/main/embedded-systems-iot.md">Embedded Systems &amp; IoT <span aria-hidden="true">↗</span></a>
+            <p class="archive-desc">Comparação didática de três modelos de sentimento com registro de métricas e latência no MLflow e inferência individual e em lote por API.</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/sentiment-analysis-mlops">Ver repositório <span aria-hidden="true">↗</span></a>
+          </li>
+
+          <li class="archive-row" data-project data-area="ml">
+            <div class="archive-title">
+              <h3><a class="title-link" href="https://github.com/ASCCJR/caderno-visao-computacional">Caderno de Visão Computacional</a></h3>
+              <p class="meta-line">YOLO11 · OpenCV · CLIP · PyTorch · Gradio</p>
+            </div>
+            <p class="archive-desc">Aplicação interativa que processa vídeos para extrair fluxo de pessoas e ocupação no varejo, com desfoque de rostos e classificação com CLIP.</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/caderno-visao-computacional">Ver repositório <span aria-hidden="true">↗</span></a>
+          </li>
+
+          <li class="archive-row" data-project data-area="dados">
+            <div class="archive-title">
+              <h3><a class="title-link" href="https://github.com/ASCCJR/ASCCJR/blob/main/embedded-systems-iot.md">Sistemas Embarcados e IoT</a></h3>
+              <p class="meta-line">Sistemas embarcados · IoT · Documentação técnica</p>
+            </div>
+            <p class="archive-desc">Coleção de experimentos, notas técnicas e projetos práticos envolvendo sistemas embarcados e internet das coisas.</p>
+            <a class="inline-cta" href="https://github.com/ASCCJR/ASCCJR/blob/main/embedded-systems-iot.md">Ver documentação <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </section>
     </section>
   </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
-      <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
-    </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Antonio Sergio Castro de Carvalho Junior</p>
+      <nav aria-label="Links do rodapé">
+        <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
+        <a href="/">Currículo</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

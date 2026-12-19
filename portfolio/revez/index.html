@@ -4,89 +4,124 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Automação no Slack para acompanhar entregas, registrar ajustes e aprovações e informar quem deve agir em seguida.">
-  <meta name="theme-color" content="#1c1d2f">
+  <meta name="theme-color" content="#f5f6f8">
   <link rel="canonical" href="https://asccjr.github.io/portfolio/revez/">
-  <link rel="stylesheet" href="../style.css?rev=codigo">
-  <title>Revez | Antonio Sergio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../../tokens.css">
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="../portfolio.js"></script>
+  <title>Revez | Antonio Sergio Jr.</title>
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="header">
+
+  <header class="site-header" data-header>
     <div class="wrap header-inner">
-      <nav class="header-nav" aria-label="Navegação do portfólio">
-        <a href="/portfolio/#projetos"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#projects"></use></svg>Projetos</a>
-        <a href="/"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#resume"></use></svg>Currículo</a>
-        <a href="https://github.com/ASCCJR"><svg aria-hidden="true" focusable="false"><use href="/portfolio/assets/nav-icons.svg#github"></use></svg>GitHub</a>
+      <a class="brand" href="/portfolio/">Antonio Sergio Jr.</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="/portfolio/#projetos" aria-current="page">Projetos</a>
+        <a href="/">Currículo</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
       </nav>
     </div>
   </header>
+
   <main id="conteudo">
-    <section class="hero case-hero revez-hero" aria-labelledby="titulo">
-      <div class="wrap hero-inner">
-        <div>
-          <a class="back" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
-          <h1 id="titulo">Revez</h1>
-          <p>Acompanhamento de entregas no Slack, da revisão ao comunicado. As consultas autorizadas informam o estado da tarefa, a próxima ação e quem deve executá-la.</p>
-        </div>
-        <figure class="revez-hero-cover">
-          <img src="../assets/revez-capa.png" alt="Capa ilustrada do Revez. Slack, Make e Google Sheets acompanham revisão, ajustes e aprovação de uma entrega simulada." width="1536" height="1024" fetchpriority="high">
-          <figcaption>Capa ilustrativa. A variação de 60% para 75% vem da correção do SLA na amostra fictícia.</figcaption>
-        </figure>
+    <section class="case-hero" aria-labelledby="titulo">
+      <div class="wrap case-hero-inner">
+        <a class="back-link" href="/portfolio/#projetos"><span aria-hidden="true">←</span> Todos os projetos</a>
+        <h1 id="titulo">Revez</h1>
+        <p class="case-summary">Acompanhamento de entregas no Slack, da revisão ao comunicado. As consultas autorizadas informam o estado da tarefa, a próxima ação e quem deve executá-la.</p>
+        <p class="meta-line">Slack · Make · Google Sheets · IA generativa</p>
       </div>
     </section>
 
     <div class="wrap case-content">
-      <div class="split-case">
-        <section aria-labelledby="titulo-fluxo">
+      <figure class="figure-plate">
+        <a class="media-link" href="../assets/revez-capa.png" aria-label="Abrir capa ilustrada do Revez em tamanho original">
+          <img src="../assets/revez-capa.png" alt="Capa ilustrada do Revez. Slack, Make e Google Sheets acompanham revisão, ajustes e aprovação de uma entrega simulada." width="1536" height="1024" fetchpriority="high">
+        </a>
+        <figcaption>
+          <span>Capa ilustrativa do piloto. A variação de 60% para 75% vem da correção do SLA na amostra fictícia.</span>
+          <a href="../assets/revez-capa.png">Abrir capa em tamanho original <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+
+      <div class="case-split">
+        <section class="case-section" aria-labelledby="titulo-fluxo">
           <h2 id="titulo-fluxo">Da revisão ao comunicado</h2>
-          <figure class="card diagram revez-flow">
-            <img src="../assets/revez-fluxo.svg" alt="Fluxograma do Revez. A consulta, o ajuste, a reentrega e a aprovação passam por mensagens diretas no Slack. Após a publicação simulada, a gestora autoriza o comunicado na thread." width="1120" height="842" loading="lazy">
+          <figure class="figure-plate">
+            <a class="media-link" href="../assets/revez-fluxo.svg" aria-label="Abrir fluxograma do Revez em tamanho original">
+              <img src="../assets/revez-fluxo.svg" alt="Fluxograma do Revez. A consulta, o ajuste, a reentrega e a aprovação passam por mensagens diretas no Slack. Após a publicação simulada, a gestora autoriza o comunicado na thread." width="1120" height="842" loading="lazy">
+            </a>
             <figcaption>
               <span>Fluxo do piloto com dados fictícios e publicação simulada.</span>
-              <a href="../assets/revez-fluxo.svg">Abrir fluxograma em tamanho original</a>
+              <a href="../assets/revez-fluxo.svg">Abrir fluxograma original <span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
         </section>
-        <div class="case-sidebar">
-          <p class="lead">A IA extrai tarefas e responsáveis da proposta inicial. O Make valida permissões e versões, e o Google Sheets registra o estado da entrega e as transições.</p>
-          <div class="comparison">
-            <article class="card comparison-card">
-              <p class="category">Mensagens diretas</p>
-              <h3>Consulta, ajuste e aprovação</h3>
-              <p>A consulta responde na DM de quem perguntou. Pareceres e pedidos de ajuste são enviados apenas a quem precisa agir.</p>
+
+        <div class="case-stack">
+          <p>A IA extrai tarefas e responsáveis da proposta inicial. O Make valida permissões e versões, e o Google Sheets registra o estado da entrega e as transições.</p>
+
+          <div class="compare-grid">
+            <article class="compare-item">
+              <h3>Consulta, ajuste e aprovação por DM</h3>
+              <p>A consulta responde na mensagem direta de quem perguntou. Pareceres e pedidos de ajuste são enviados apenas a quem precisa agir.</p>
             </article>
-            <article class="card comparison-card corrected">
-              <p class="category">Thread da entrega</p>
-              <h3>Comunicado autorizado</h3>
-              <p>A liderança autoriza o comunicado após a publicação simulada. O Revez envia uma única mensagem na thread da entrega.</p>
+            <article class="compare-item is-verified">
+              <h3>Comunicado autorizado na thread</h3>
+              <p>A liderança autoriza o comunicado após a publicação simulada. O Revez envia uma única mensagem consolidada na thread da entrega.</p>
             </article>
           </div>
-          <section class="case-note" aria-labelledby="titulo-acesso">
+
+          <section class="case-section" aria-labelledby="titulo-acesso">
             <h2 id="titulo-acesso">Validação de acesso</h2>
-            <p>O teste com duas contas confirmou que os detalhes da tarefa só ficam disponíveis para a conta vinculada. A outra conta recebe uma resposta neutra na própria DM.</p>
+            <p>O teste com duas contas confirmou que os detalhes da tarefa só ficam disponíveis para a conta vinculada. A outra conta recebe uma resposta neutra na própria DM, sem leitura da planilha.</p>
           </section>
         </div>
       </div>
 
-      <div class="proof-grid revez-proofs">
-        <figure class="card diagram slack-proof">
-          <img src="../assets/revez-consulta-slack.png" alt="O Revez apresenta, na DM, o estado simulado da entrega e a próxima ação da gestora." width="660" height="118" loading="lazy">
-          <figcaption>Consulta de status por DM. Captura do piloto com uma entrega fictícia.</figcaption>
-        </figure>
-        <figure class="card diagram slack-proof">
-          <img src="../assets/revez-comunicado-slack.png" alt="O Revez envia à thread a confirmação de que o painel está disponível no ambiente simulado." width="660" height="98" loading="lazy">
-          <figcaption>Comunicado na thread após a autorização. A publicação do painel foi simulada.</figcaption>
-        </figure>
-      </div>
+      <section class="case-section" aria-labelledby="titulo-evidencias">
+        <h2 id="titulo-evidencias">Evidências no Slack</h2>
+        <div class="proof-pair">
+          <figure class="figure-plate figure-dark">
+            <div class="figure-media-wrap">
+              <a class="media-link" href="../assets/revez-consulta-slack.png" aria-label="Abrir captura de consulta no Slack em tamanho original">
+                <img src="../assets/revez-consulta-slack.png" alt="O Revez apresenta, na DM, o estado simulado da entrega e a próxima ação da gestora." width="660" height="118" loading="lazy">
+              </a>
+            </div>
+            <figcaption>
+              <span>Consulta de status por DM com uma entrega fictícia.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="figure-plate figure-dark">
+            <div class="figure-media-wrap">
+              <a class="media-link" href="../assets/revez-comunicado-slack.png" aria-label="Abrir captura de comunicado no Slack em tamanho original">
+                <img src="../assets/revez-comunicado-slack.png" alt="O Revez envia à thread a confirmação de que o painel está disponível no ambiente simulado." width="660" height="98" loading="lazy">
+              </a>
+            </div>
+            <figcaption>
+              <span>Comunicado na thread após autorização, com publicação simulada.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
     </div>
   </main>
-  <footer class="wrap footer">
-    <span>Antonio Sergio Castro de Carvalho Junior</span>
-    <nav aria-label="Links do rodapé">
-      <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
-      <a href="https://github.com/ASCCJR">GitHub</a>
-      <a href="/">Currículo</a>
-    </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Antonio Sergio Castro de Carvalho Junior</p>
+      <nav aria-label="Links do rodapé">
+        <a href="https://www.linkedin.com/in/asccjr/">LinkedIn</a>
+        <a href="https://github.com/ASCCJR">GitHub</a>
+        <a href="/">Currículo</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
