@@ -7,15 +7,10 @@
       .body { font-family: "Inter", system-ui, -apple-system, sans-serif; }
       .num  { font-variant-numeric: tabular-nums; }
     </style>
-    <linearGradient id="or-wash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f5f6f8"/>
-      <stop offset="100%" stop-color="#e9edf5"/>
-    </linearGradient>
   </defs>
 
-  <!-- Architectural gallery backdrop -->
-  <rect width="1280" height="720" fill="url(#or-wash)"/>
-  <rect width="1280" height="6" fill="#1849d6"/>
+  <!-- Flat architectural gallery backdrop -->
+  <rect width="1280" height="720" fill="#f5f6f8"/>
   <line x1="600" y1="0" x2="600" y2="720" stroke="#d6dbe5" stroke-width="1"/>
 
   <!-- Left column: Hero commercial finding -->
@@ -114,8 +109,7 @@
     </g>
 
     <!-- Audit callout -->
-    <rect x="40" y="516" width="484" height="48" rx="8" fill="#e8eeff"/>
-    <rect x="40" y="516" width="4" height="48" rx="2" fill="#1849d6"/>
-    <text x="58" y="546" class="body num" font-size="15.5" font-weight="500" fill="#1034a6">Auditoria Silver: -5.268 duplicatas · -£245,7k em estornos no dia</text>
+    <rect x="40" y="516" width="484" height="48" rx="8" fill="#e8eeff" stroke="#c5d4ff" stroke-width="1"/>
+    <text x="56" y="546" class="body num" font-size="15.5" font-weight="500" fill="#1034a6">Auditoria Silver: -5.268 duplicatas · -£245,7k em estornos no dia</text>
   </g>
 </svg>

@@ -58,7 +58,28 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) transparent;
   -webkit-text-size-adjust: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
 }
 
 body {
@@ -155,7 +176,7 @@ input:focus-visible + label {
   min-height: var(--header-h);
   display: flex;
   align-items: center;
-  background: transparent;
+  background: var(--bg);
   border-bottom: 1px solid transparent;
   transition:
     background-color var(--dur-base) var(--ease-out),

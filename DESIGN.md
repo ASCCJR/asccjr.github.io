@@ -37,11 +37,11 @@ A fonte única de verdade dos tokens está em [tokens.css](tokens.css), comparti
   - A vitrine (`/portfolio/`) abre com hero claro sangrando desde `y = 0`, título monumental em inglês (`Data, Automation & Applied AI`), uma ação principal e um palco visual interativo com seletor segmentado.
   - O currículo (`/`) abre diretamente na folha tipográfica de documento, com botão `Imprimir / PDF` no cabeçalho interno da folha (oculto junto ao `.site-header` em `@media print`) e regras de impressão em [style.css](style.css).
 - **Ritmo em duas camadas na vitrine**: galeria editorial uniforme em duas colunas (`16:9`) para os projetos selecionados com evidências visuais e índice estruturado com divisórias `1px` para repositórios e experimentos.
-- **Zero poluição decorativa**:
+- **Zero poluição decorativa (`gemini-frontend-design` + `unslop-ui`)**:
   - Inicie seções diretamente com `<h1>`, `<h2>` ou `<h3>` (sem eyebrows/kickers acima de títulos).
-  - Não utilize chips, pílulas ou badges não interativos para listar tecnologias; apresente a stack em linha tipográfica plana (`.meta-line`).
+  - Não utilize bordas laterais coloridas decorativas (`#1`), gradientes/glows em fundos ou cartões (`#11`), ícones emoji (`#12`), pontos verdes falsos de "ao vivo" em timestamps estáticos (`#13`), nem chips/badges em estados normais (`#6`).
+  - Mantenha peso tipográfico constante entre abas ativas e inativas (`#7`), use `scrollbar-gutter: stable` com barra fina (`#15`), torne linhas inteiras de listas clicáveis (`#8`) e sincronize abas/filtros ativos na URL (`?area=`, `?destaque=`, `?tela=`).
   - Use no máximo um botão CTA principal por bloco de conteúdo e controles segmentados conectados (`.segmented`) para filtros ou alternância de telas.
-  - Evite caixas aninhadas dentro de caixas e numeração decorativa artificial.
 - **Movimento calibrado**: nomeie explicitamente as propriedades em `transition` (`160ms–220ms`, `cubic-bezier(0.22, 1, 0.36, 1)`) e respeite `@media (prefers-reduced-motion: reduce)`.
 - **Evidências reais e cliques intuitivos**: preserve capturas autênticas das versões publicadas, mantenha dados simulados sempre identificados nas legendas e torne clicáveis todas as imagens de projeto, títulos e figuras dos estudos de caso (com destaque sutil de borda e escala no hover).
 
